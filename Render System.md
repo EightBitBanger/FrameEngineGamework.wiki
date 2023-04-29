@@ -119,7 +119,7 @@ Shader* RenderSystem::defaultShader;
 
 
 <br><br/>
-## Drawing a frame.
+## Drawing a frame
 
 > Draw the current frame as it stands in the scene.
 ```c++
