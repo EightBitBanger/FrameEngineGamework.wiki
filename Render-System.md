@@ -1,10 +1,10 @@
 ## Overview
-The render system will allocate and manage object associated with the rendering pipeline. Objects including meshes, materials, cameras and many others provide the user with complete control over the render state.
+The render system will allocate and manage objects associated with the rendering pipeline. Objects including meshes, materials, cameras and many others provide the user with complete control over the render state.
 
 <br><br/>
 ## Setting up the renderer
 
-> Set the target render context.
+> Set the target render context window to which the renderer will draw.
 ```c++
 GLenum RenderSystem::SetRenderTarget(HWND wHndl);
 ```
@@ -21,67 +21,46 @@ void RenderSystem::SetViewport(unsigned int x, unsigned int y, unsigned int w, u
 <br><br/>
 ## Render system components
 
-> Create an entity object and return its pointer.
+> Entity objects provide a transformation for attached render objects.
 ```c++
 Entity* RenderSystem::CreateEntity(void);
-```
-> Destroy an entity object and return true on success.
-```c++
-bool RenderSystem::DestroyEntity(Entity* entityPtr);
+bool    RenderSystem::DestroyEntity(Entity* entityPtr);
 ```
 
-> Create a mesh object and return its pointer.
+> Mesh objects contain vertex buffer and sub mesh data.
 ```c++
 Mesh* RenderSystem::CreateMesh(void);
-```
-> Destroy a mesh object and return true on success.
-```c++
-bool RenderSystem::DestroyMesh(Mesh* meshPtr);
+bool  RenderSystem::DestroyMesh(Mesh* meshPtr);
 ```
 
-> Create a shader object and return its pointer.
+> Shader objects handle vertex and fragment scripts and shader program compilation.
 ```c++
 Shader* RenderSystem::CreateShader(void);
-```
-> Destroy a shader object and return true on success.
-```c++
-bool RenderSystem::DestroyShader(Shader* shaderPtr);
+bool    RenderSystem::DestroyShader(Shader* shaderPtr);
 ```
 
-> Create a camera object and return its pointer.
+> Camera object provide a projection angle and view for rendering. Note the camera must be assigned to the render system`s "cameraMain" pointer.
 ```c++
 Camera* RenderSystem::CreateCamera(void);
-```
-> Destroy a camera object and return true on success.
-```c++
-bool RenderSystem::DestroyCamera(Camera* cameraPtr);
+bool    RenderSystem::DestroyCamera(Camera* cameraPtr);
 ```
 
-> Create a material object and return its pointer.
+> Materials contain texture and color data for mesh rendering.
 ```c++
 Material* RenderSystem::CreateMaterial(void);
-```
-> Destroy a material object and return true on success.
-```c++
-bool RenderSystem::DestroyMaterial(Material* materialPtr);
+bool      RenderSystem::DestroyMaterial(Material* materialPtr);
 ```
 
-> Create a sky object and return its pointer.
+> Sky objects provide a background for rendering. Note the object must be assigned to the render system`s "skyMain" pointer.
 ```c++
 Sky* RenderSystem::CreateSky(void);
-```
-> Destroy a sky object and return true on success.
-```c++
 bool RenderSystem::DestroySky(Sky* skyPtr);
 ```
 
-> Create a script object and return its pointer.
+> Script objects are function pointers to a "Create" and "Run" functions provided by the user.
 ```c++
 Script* RenderSystem::CreateScript(void);
-```
-> Destroy a script object and return true on success.
-```c++
-bool RenderSystem::DestroyScript(Script* scriptPtr);
+bool    RenderSystem::DestroyScript(Script* scriptPtr);
 ```
 
 <br><br/>
@@ -90,7 +69,9 @@ bool RenderSystem::DestroyScript(Script* scriptPtr);
 > Create a scene object and return its pointer.
 ```c++
 Scene* RenderSystem::CreateScene(void);
+bool   RenderSystem::DestroyScene(Scene* scenePtr);
 ```
+
 > Get a scene object currently in the render queue.
 ```c++
 Scene* RenderSystem::GetScene(unsigned int index);
@@ -99,26 +80,23 @@ Scene* RenderSystem::GetScene(unsigned int index);
 ```c++
 unsigned int RenderSystem::GetSceneCount(void);
 ```
-> Destroy a scene object and return true on success.
-```c++
-bool RenderSystem::DestroyScene(Scene* scenePtr);
-```
 
-> Add a scene to the render queue for drawing.
+> The render queue is a list of scenes that the renderer will draw to the render context.
 ```c++
 void RenderSystem::AddToRenderQueue(Scene* scene);
-```
-> Remove a scene from the render queue.
-```c++
 bool RenderSystem::RemoveFromRenderQueue(Scene* scene);
 ```
-> Get the number of scenes in the render queue.
+
+<br><br/>
+## Accessing a render scene
+
+> Return the number of scene objects in the render queue.
 ```c++
 unsigned int RenderSystem::GetRenderQueueSize(void);
 ```
-> Return a scene pointer at the index position within the render queue.
+> Return a scene object from the render queue. 
 ```c++
-Scene* RenderSystem::GetRenderQueueScene(unsigned int index);
+Scene*       RenderSystem::GetRenderQueueScene(unsigned int index);
 ```
 
 <br><br/>
