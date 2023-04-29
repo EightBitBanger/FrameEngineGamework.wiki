@@ -1,21 +1,25 @@
+## Overview
+The resource manager loads and allocates memory for assets used by other systems. Files will be loaded in and organized as resource tags. Each tag has a name and can be identified by the name that was provided when loading. Duplicate resource names are not permitted unless the resource types are different.
+
+<br><br/>
+
 ## Load a resource from a file.
-***
 
 > Load a wavefront model file and assign it a resource tag name.
 ```c++
-bool ResourceManager::LoadWaveFront(std::string path, std::string resourceName);
+bool ResourceManager::LoadWaveFront(std::string path, std::string name);
 ```
 > Load a texture image file and assign it a resource tag name.
 ```c++
-bool ResourceManager::LoadTexture(std::string path, std::string resourceName);
+bool ResourceManager::LoadTexture(std::string path, std::string name);
 ```
 > Load a GLSL shader file and assign it a resource tag name.
 ```c++
-bool ResourceManager::LoadShaderGLSL(std::string path, std::string resourceName);
+bool ResourceManager::LoadShaderGLSL(std::string path, std::string name);
 ```
 
+<br><br/>
 ## Find a resource by name.
-***
 
 > Find a mesh resource by its resource tag name.
 ```c++
@@ -34,8 +38,8 @@ ShaderTag* ResourceManager::FindShaderTag(std::string name);
 ColliderTag* ResourceManager::FindColliderTag(std::string name);
 ```
 
+<br><br/>
 ## Free a loaded resource.
-***
 
 > Destroy and deallocate a mesh model resource by its name.
 ```c++
@@ -54,8 +58,8 @@ bool ResourceManager::UnloadShaderTag(std::string name);
 void ResourceManager::DestroyAssets(void);
 ```
 
+<br><br/>
 ## Create an object from a loaded resource.
-***
 
 > Create a render mesh object from a mesh resource tag.
 ```c++
@@ -74,8 +78,8 @@ Shader* ResourceManager::CreateShaderFromTag(std::string name);
 rp3d::BoxShape* ResourceManager::GetColliderFromTag(std::string name);
 ```
 
+<br><br/>
 ## Load a scene from a ".scene" file.
-***
 
 > Load a ".scene" file. Scene files construct scenes on load from definition and location files.
 ```c++
@@ -89,4 +93,3 @@ bool ResourceManager::LoadDefinitions(std::string path);
 ```c++
 bool ResourceManager::LoadLocations(std::string path);
 ```
-
