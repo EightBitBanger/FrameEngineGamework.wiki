@@ -10,11 +10,6 @@ The mesh object abstracts out the complexities of sub meshes and vertex buffers.
 void Reallocate(unsigned int newBufferSize);
 ```
 
-> Set the primitive drawing type for the vertex data.
-```c++
-void SetPrimitive(int primitiveType);
-```
-
 > Set and enable a vertex attribute layout.
 ```c++
 void SetAttribute(int index, int attributeCount, int vertexSize, int byteOffset);
@@ -32,6 +27,29 @@ void LoadVertexBuffer(Vertex* bufferData, int vertexCount);
 ```c++
 void LoadIndexBuffer(Index* bufferData, int indexCount);
 ```
+
+### Primitive drawing types
+
+```c++
+#define  MESH_POINTS          GL_POINTS
+#define  MESH_LINES           GL_LINES
+#define  MESH_LINE_STRIP      GL_LINE_STRIP
+#define  MESH_LINE_LOOP       GL_LINE_LOOP
+
+#define  MESH_TRIANGLES       GL_TRIANGLES
+#define  MESH_TRIANGLE_STRIP  GL_TRIANGLE_STRIP
+#define  MESH_TRIANGLE_FAN    GL_TRIANGLE_FAN
+
+#define  MESH_QUADS           GL_QUADS
+#define  MESH_QUAD_STRIP      GL_QUAD_STRIP
+#define  MESH_POLYGON         GL_POLYGON
+```
+
+> Set the primitive drawing type for the vertex data.
+```c++
+void SetPrimitive(int primitiveType);
+```
+
 
 <br><br/>
 ## Rendering the vertex buffer
