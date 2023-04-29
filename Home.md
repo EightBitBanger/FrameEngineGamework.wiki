@@ -14,6 +14,7 @@
 ## Render system components
 
 * [Camera](Cameras)
+* [Entity](Entities)
 
 
 
