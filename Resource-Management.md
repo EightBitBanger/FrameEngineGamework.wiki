@@ -1,14 +1,6 @@
+***
 
-***
-***
-***
-## Resource system 
-> Initiate must be called before the resource management system can be used.
-```c++
-void Initiate(void);
-```
-
-## Load a resource from a data source file.
+## Load a resource from a file.
 
 > Load a wavefront model file and assign it a resource tag name.
 ```c++
@@ -23,7 +15,7 @@ bool LoadTexture(std::string path, std::string resourceName);
 bool LoadShaderGLSL(std::string path, std::string resourceName);
 ```
 
-## Find a resource by its tag name.
+## Find a resource by name.
 
 > Find a mesh resource by its resource tag name.
 ```c++
@@ -42,7 +34,7 @@ ShaderTag* FindShaderTag(std::string name);
 ColliderTag* FindColliderTag(std::string name);
 ```
 
-## Destroy a loaded asset.
+## Free a loaded resource.
 
 > Destroy and deallocate a mesh model resource by its name.
 ```c++
@@ -61,7 +53,7 @@ bool UnloadShaderTag(std::string name);
 void DestroyAssets(void);
 ```
 
-## Create a resource object from a loaded resource.
+## Create an object from a loaded resource.
 
 > Create a render mesh object from a mesh resource tag.
 ```c++
