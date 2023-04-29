@@ -1,78 +1,94 @@
 # Resource management
 
-Initiate must be called before using the management system.
+> Prepare the loading system.
 ```c++
-void  ResourceManager :: Initiate( void );
+void Initiate(void);
 ```
 
-## Loading a resource from a file.
+## Load a resource from a data source file.
 
-Load an ".obj" wavefront model file.
+> Load a wavefront model file and assign it a resource tag name.
 ```c++
-bool  ResourceManager :: LoadWaveFront( std::string filename, std::string resourceName );
+bool LoadWaveFront(std::string path, std::string resourceName);
 ```
-Load a ".png" texture file.
+> Load a texture image file and assign it a resource tag name.
 ```c++
-bool  ResourceManager :: LoadTexture( std::string filename, std::string resourceName );
+bool LoadTexture(std::string path, std::string resourceName);
 ```
-Load a ".shader" GLSL shader program.
+> Load a GLSL shader file and assign it a resource tag name.
 ```c++
-bool  ResourceManager :: LoadShaderGLSL( std::string path, std::string resourceName );
-```
-
-## Finding a loaded resource.
-
-Find and return a loaded mesh resource.
-```c++
-MeshTag*  ResourceManager :: FindMeshTag( std::string name );
-```
-Find and return a loaded texture resource.
-```c++
-TextureTag*  ResourceManager :: FindTextureTag( std::string name );
-```
-Find and return a loaded GLSL shader resource.
-```c++
-ShaderTag*  ResourceManager :: FindShaderTag( std::string name );
-```
-Find and return a loaded collision shape resource.
-```c++
-ColliderTag*  ResourceManager :: FindColliderTag( std::string name );
+bool LoadShaderGLSL(std::string path, std::string resourceName);
 ```
 
-## Creating components from loaded resources.
+## Find a resource by its tag name.
 
-Create a mesh component for the renderer from a loaded mesh resource.
+> Find a mesh resource by its resource tag name.
 ```c++
-Mesh*  ResourceManager :: CreateMeshFromTag( std::string name );
+MeshTag* FindMeshTag(std::string name);
 ```
-Create a material component for the renderer from a loaded texture resource.
+> Find a texture resource by its resource tag name.
 ```c++
-Material*  ResourceManager :: CreateMaterialFromTag( std::string name );
+TextureTag* FindTextureTag(std::string name);
 ```
-Create a shader component for the renderer from a loaded shader resource.
+> Find a shader resource by its resource tag name.
 ```c++
-Shader*  ResourceManager :: CreateShaderFromTag( std::string name );
+ShaderTag* FindShaderTag(std::string name);
 ```
-Get a physics collider from a loaded collision resource.
+> Find a resource by its resource tag name.
 ```c++
-rp3d::BoxShape*  ResourceManager :: GetColliderFromTag( std::string name );
+ColliderTag* FindColliderTag(std::string name);
 ```
 
-## Freeing a resource.
+## Destroy a loaded asset.
 
-Unload and free a loaded mesh resource.
+> Destroy and deallocate a mesh model resource by its name.
 ```c++
-bool  ResourceManager :: UnloadMeshTag( std::string name );
+bool UnloadMeshTag(std::string name);
 ```
-Unload and free a loaded texture resource.
+> Destroy and deallocate a texture image resource by its name.
 ```c++
-bool  ResourceManager :: UnloadTextureTag( std::string name );
+bool UnloadTextureTag(std::string name);
 ```
-Unload and free a loaded shader resource.
+> Destroy and deallocate a shader program resource by its name.
 ```c++
-bool  ResourceManager :: UnloadShaderTag( std::string name );
+bool UnloadShaderTag(std::string name);
 ```
-Clear all loaded assets and any memory allocated therein.
+> Purge all assets loaded in the resource system.
 ```c++
-void  ResourceManager :: DestroyAssets( void );
+void DestroyAssets(void);
 ```
+
+## Create a resource object from a loaded resource.
+
+> Create a render mesh object from a mesh resource tag.
+```c++
+Mesh* CreateMeshFromTag(std::string name);
+```
+> Create a material object from a texture image resource tag.
+```c++
+Material* CreateMaterialFromTag(std::string name);
+```
+> Create a shader object from a GLSL shader resource tag.
+```c++
+Shader* CreateShaderFromTag(std::string name);
+```
+> Get a physics collision shape from a collider resource tag.
+```c++
+rp3d::BoxShape* GetColliderFromTag(std::string name);
+```
+
+## Load a scene from a ".scene" file.
+
+> Load a ".scene" file. Scene files construct scenes on load from definition and location files.
+```c++
+bool LoadScene(std::string path);
+```
+> Definition files initiate and define resources for use within the engine.
+```c++
+bool LoadDefinitions(std::string path);
+```
+> Locations files place and structure objects within the scene.
+```c++
+bool LoadLocations(std::string path);
+```
+
