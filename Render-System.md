@@ -121,19 +121,13 @@ unsigned int RenderSystem::GetRenderQueueSize(void);
 Scene* RenderSystem::GetRenderQueueScene(unsigned int index);
 ```
 
-> Calculate the model matrix from a given transform.
-```c++
-glm::mat4 RenderSystem::CalculateModelMatrix(Transform& modelTransform);
-```
+<br><br/>
+## Check openGL errors
 
 > Return a list of any and all openGL error codes.
 ```c++
 std::vector<std::string> RenderSystem::GetGLErrorCodes(std::string errorLocationString);
 ```
-
-
-
-
 
 <br><br/>
 ## Default rendering objects
