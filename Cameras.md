@@ -21,13 +21,13 @@ void SetMouseCenter(int mouseResetX, int mouseResetY);
 
 
 <br><br/>
-## Attachment pointers
+## Camera attachments
 
-> Script component pointer.
+> Pointer to a user script object.
 ```c++
 Script* script;
 ```
-> Rigid body component pointer.
+> Pointer to an attached rigid body object.
 ```c++
 rp3d::RigidBody* rigidBody;
 ```
