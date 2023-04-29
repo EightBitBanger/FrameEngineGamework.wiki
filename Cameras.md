@@ -21,7 +21,7 @@ void SetMouseCenter(int mouseResetX, int mouseResetY);
 
 
 <br><br/>
-## Camera attachments
+## Attachments
 
 > Pointer to a user script object.
 ```c++
@@ -34,7 +34,7 @@ rp3d::RigidBody* rigidBody;
 
 
 <br><br/>
-## Camera physics
+## Physics
 
 > Calculate the physical weight proportions by the size and offset of attached colliders.
 ```c++
