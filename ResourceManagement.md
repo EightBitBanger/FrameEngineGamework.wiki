@@ -1,5 +1,3 @@
-# Resource management
-
 > Prepare the loading system.
 ```c++
 void Initiate(void);
