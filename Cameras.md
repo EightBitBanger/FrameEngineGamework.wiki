@@ -56,6 +56,13 @@ void AddCollider(ColliderTag* colliderTag, float x, float y, float z);
 void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 ```
 
+### Gravity
+
+> Set the gravity state.
+```c++
+void EnableGravity(bool enabled);
+```
+
 ### Physical parameters
 
 > Set the rigid body mass.
@@ -80,13 +87,6 @@ void SetLinearAxisLockFactor(float x, float y, float z);
 > Set the angular rotation lock multiplier.
 ```c++
 void SetAngularAxisLockFactor(float x, float y, float z);
-```
-
-### Gravity
-
-> Set the gravity state.
-```c++
-void EnableGravity(bool enabled);
 ```
 
 ### Body type
