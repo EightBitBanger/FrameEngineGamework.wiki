@@ -28,7 +28,7 @@ float GetYaw(float pitch);
 ```
 
 <br><br/>
-## Physics
+## Camera physics
 
 > Add directional force to the rigid body.
 ```c++
