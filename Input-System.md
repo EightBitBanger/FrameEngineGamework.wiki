@@ -1,6 +1,7 @@
 ## Overview
 The input system provides the application with user input from human input devices. Keyboard keys can be queried, as well as mouse input.
 
+
 <br><br/>
 ## Check keyboard input
 
@@ -15,26 +16,6 @@ bool CheckKeyReleased(int keyid);
 > Check if a key is currently being held down.
 ```c++
 bool CheckKeyCurrent(int keyid);
-```
-
-<br><br/>
-## Check mouse input
-
-> Check if the left mouse button is pressed.
-```c++
-bool CheckMouseLeftPressed(void);
-```
-> Check if the right mouse button is pressed.
-```c++
-bool CheckMouseRightPressed(void);
-```
-> Check if the left mouse button is release.
-```c++
-bool CheckMouseLeftReleased(void);
-```
-> Check if the right mouse button is release.
-```c++
-bool CheckMouseRightReleased(void);
 ```
 
 
@@ -58,21 +39,8 @@ void ClearKeyReleased(int keyid);
 void ClearKeyCurrent(int keyid);
 ```
 
-
 <br><br/>
-## Clear mouse input
-
-> Clear the state of the left mouse button.
-```c++
-void ClearMouseLeft(void);
-```
-> Clear the state of the right mouse button.
-```c++
-void ClearMouseRight(void);
-```
-
-<br><br/>
-## Clear keyboard input states
+## Clear all keyboard input states
 
 > Clear all key states.
 ```c++
@@ -91,6 +59,7 @@ void ClearKeysReleased(void);
 void ClearKeysCurrent(void);
 ```
 
+
 <br><br/>
 ## Set keyboard input states directly
 
@@ -101,6 +70,28 @@ void SetKeyPressed(int keyid);
 > Set a released key state on the key ID index.
 ```c++
 void SetKeyReleased(int keyid);
+```
+
+
+
+<br><br/>
+## Check mouse input
+
+> Check if the left mouse button is pressed.
+```c++
+bool CheckMouseLeftPressed(void);
+```
+> Check if the right mouse button is pressed.
+```c++
+bool CheckMouseRightPressed(void);
+```
+> Check if the left mouse button is release.
+```c++
+bool CheckMouseLeftReleased(void);
+```
+> Check if the right mouse button is release.
+```c++
+bool CheckMouseRightReleased(void);
 ```
 
 
@@ -123,3 +114,17 @@ void SetMouseLeftReleased(bool State);
 ```c++
 void SetMouseRightReleased(bool State);
 ```
+
+
+<br><br/>
+## Clear mouse input
+
+> Clear the state of the left mouse button.
+```c++
+void ClearMouseLeft(void);
+```
+> Clear the state of the right mouse button.
+```c++
+void ClearMouseRight(void);
+```
+
