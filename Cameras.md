@@ -31,6 +31,11 @@ float GetYaw(float pitch);
 <br><br/>
 ## Camera physics
 
+> Calculate the physical weight proportions by the size and offset of attached colliders.
+```c++
+void CalculatePhysics(void);
+```
+
 > Add directional force to the rigid body.
 ```c++
 void AddForce(float x, float y, float z);
@@ -40,6 +45,8 @@ void AddForce(float x, float y, float z);
 void AddTorque(float x, float y, float z);
 ```
 
+### Colliders
+
 > Add a collider from a resource tag at the offset position x, y, z.
 ```c++
 void AddCollider(ColliderTag* colliderTag, float x, float y, float z);
@@ -48,6 +55,8 @@ void AddCollider(ColliderTag* colliderTag, float x, float y, float z);
 ```c++
 void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 ```
+
+### Physical parameters
 
 > Set the rigid body mass.
 ```c++
@@ -62,6 +71,8 @@ void SetLinearDamping(float damping);
 void SetAngularDamping(float damping);
 ```
 
+### Lock factor
+
 > Set the linear movement lock multiplier.
 ```c++
 void SetLinearAxisLockFactor(float x, float y, float z);
@@ -71,15 +82,14 @@ void SetLinearAxisLockFactor(float x, float y, float z);
 void SetAngularAxisLockFactor(float x, float y, float z);
 ```
 
+### Gravity
+
 > Set the gravity state.
 ```c++
 void EnableGravity(bool enabled);
 ```
 
-> Calculate the physical weight proportions by the size and offset of attached colliders.
-```c++
-void CalculatePhysics(void);
-```
+### Body type
 
 > Make the rigid body non movable.
 ```c++
