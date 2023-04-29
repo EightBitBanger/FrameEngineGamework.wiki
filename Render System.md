@@ -89,7 +89,7 @@ Scene*       RenderSystem::GetRenderQueueScene(unsigned int index);
 ```
 
 <br><br/>
-## Rendering asset pointers
+## Rendering attachments
 
 > Pointer to the current sky object used during rendering.
 ```c++
