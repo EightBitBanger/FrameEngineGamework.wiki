@@ -1,0 +1,90 @@
+## Overview
+
+
+<br><br/>
+## Mouse look
+
+> Enable/disable mouse look.
+```c++
+void EnableMouseLook(void);
+void DisableMouseLook(void);
+```
+> Update the mouse look state by the deltaTime. The mouse will reset to mouseResetX and mouseResetY.
+```c++
+void MouseLook(float deltaTime, int mouseResetX, int mouseResetY);
+```
+> Set the position that the mouse will reset to when calling mouse look update.
+```c++
+void SetMouseCenter(int mouseResetX, int mouseResetY);
+```
+
+<br><br/>
+## Camera angles
+
+> Get the camera looking angles.
+```c++
+float GetPitch(void);
+float GetYaw(float pitch);
+```
+
+<br><br/>
+## Physics
+
+> Add directional force to the rigid body.
+```c++
+void AddForce(float x, float y, float z);
+```
+> Add rotational torque to the rigid body.
+```c++
+void AddTorque(float x, float y, float z);
+```
+
+> Add a collider from a resource tag at the offset position x, y, z.
+```c++
+void AddCollider(ColliderTag* colliderTag, float x, float y, float z);
+```
+> Add a box collider shape at the offset position x, y, z.
+```c++
+void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
+```
+
+> Set the rigid body mass.
+```c++
+void SetMass(float mass);
+```
+> Set the rigid body physical resistance to movement.
+```c++
+void SetLinearDamping(float damping);
+```
+> Set the rigid body physical resistance to rotation.
+```c++
+void SetAngularDamping(float damping);
+```
+
+> Set the linear movement lock multiplier.
+```c++
+void SetLinearAxisLockFactor(float x, float y, float z);
+```
+> Set the angular rotation lock multiplier.
+```c++
+void SetAngularAxisLockFactor(float x, float y, float z);
+```
+
+> Set the gravity state.
+```c++
+void EnableGravity(bool enabled);
+```
+
+> Calculate the physical weight proportions by the size and offset of attached colliders.
+```c++
+void CalculatePhysics(void);
+```
+
+> Make the rigid body non movable.
+```c++
+void SetRigidBodyStatic(void);
+```
+> Make the rigid body dynamically movable.
+```c++
+void SetRigidBodyDynamic(void);
+```
