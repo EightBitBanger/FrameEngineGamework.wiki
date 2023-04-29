@@ -7,16 +7,16 @@ The camera object sets a projection angle for rendering. The camera has a transf
 
 > Enable/disable mouse look.
 ```c++
-void EnableMouseLook(void);
-void DisableMouseLook(void);
+void Camera::EnableMouseLook(void);
+void Camera::DisableMouseLook(void);
 ```
 > Update the mouse look state by the deltaTime. The mouse will reset to screen positions mouseResetX and mouseResetY.
 ```c++
-void MouseLook(float deltaTime, int mouseResetX, int mouseResetY);
+void Camera::MouseLook(float deltaTime, int mouseResetX, int mouseResetY);
 ```
 > Set the position that the mouse will reset to when calling mouse look update.
 ```c++
-void SetMouseCenter(int mouseResetX, int mouseResetY);
+void Camera::SetMouseCenter(int mouseResetX, int mouseResetY);
 ```
 
 
@@ -25,11 +25,11 @@ void SetMouseCenter(int mouseResetX, int mouseResetY);
 
 > Pointer to a user script object.
 ```c++
-Script* script;
+Script* Camera::script;
 ```
 > Pointer to an attached rigid body object.
 ```c++
-rp3d::RigidBody* rigidBody;
+rp3d::RigidBody* Camera::rigidBody;
 ```
 
 
@@ -38,69 +38,69 @@ rp3d::RigidBody* rigidBody;
 
 > Calculate the physical weight proportions by the size and offset of attached colliders.
 ```c++
-void CalculatePhysics(void);
+void Camera::CalculatePhysics(void);
 ```
 
 > Add directional force to the rigid body.
 ```c++
-void AddForce(float x, float y, float z);
+void Camera::AddForce(float x, float y, float z);
 ```
 > Add rotational torque to the rigid body.
 ```c++
-void AddTorque(float x, float y, float z);
+void Camera::AddTorque(float x, float y, float z);
 ```
 
 ### Colliders
 
 > Add a collider from a resource tag at the offset position x, y, z.
 ```c++
-void AddCollider(ColliderTag* colliderTag, float x, float y, float z);
+void Camera::AddCollider(ColliderTag* colliderTag, float x, float y, float z);
 ```
 > Add a box collider shape at the offset position x, y, z.
 ```c++
-void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
+void Camera::AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 ```
 
 ### Gravity
 
 > Set the gravity state.
 ```c++
-void EnableGravity(bool enabled);
+void Camera::EnableGravity(bool enabled);
 ```
 
 ### Weight
 
 > Set the rigid body mass.
 ```c++
-void SetMass(float mass);
+void Camera::SetMass(float mass);
 ```
 > Set the rigid body physical resistance to movement.
 ```c++
-void SetLinearDamping(float damping);
+void Camera::SetLinearDamping(float damping);
 ```
 > Set the rigid body physical resistance to rotation.
 ```c++
-void SetAngularDamping(float damping);
+void Camera::SetAngularDamping(float damping);
 ```
 
 ### Lock factor
 
 > Set the linear movement lock multiplier.
 ```c++
-void SetLinearAxisLockFactor(float x, float y, float z);
+void Camera::SetLinearAxisLockFactor(float x, float y, float z);
 ```
 > Set the angular rotation lock multiplier.
 ```c++
-void SetAngularAxisLockFactor(float x, float y, float z);
+void Camera::SetAngularAxisLockFactor(float x, float y, float z);
 ```
 
 ### Body type
 
 > Make the rigid body non movable.
 ```c++
-void SetRigidBodyStatic(void);
+void Camera::SetRigidBodyStatic(void);
 ```
 > Make the rigid body dynamically movable.
 ```c++
-void SetRigidBodyDynamic(void);
+void Camera::SetRigidBodyDynamic(void);
 ```
