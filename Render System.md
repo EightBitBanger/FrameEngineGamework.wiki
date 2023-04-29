@@ -21,7 +21,7 @@ void RenderSystem::SetViewport(unsigned int x, unsigned int y, unsigned int w, u
 
 
 <br><br/>
-## Render system components
+## Components
 
 > Entity objects provide a transformation for attached render objects.
 ```c++
@@ -66,6 +66,7 @@ bool    RenderSystem::DestroyScript(Script* scriptPtr);
 ```
 
 
+
 <br><br/>
 ## Scene system
 
@@ -88,8 +89,10 @@ unsigned int RenderSystem::GetRenderQueueSize(void);
 Scene*       RenderSystem::GetRenderQueueScene(unsigned int index);
 ```
 
+
+
 <br><br/>
-## Rendering attachments
+## Attachments
 
 > Pointer to the current sky object used during rendering.
 ```c++
@@ -100,8 +103,10 @@ Sky* RenderSystem::skyMain;
 Camera* RenderSystem::cameraMain;
 ```
 
+
+
 <br><br/>
-## Default rendering objects
+## Default components
 
 > Pointer to a default material object.
 ```c++
@@ -112,10 +117,11 @@ Material* RenderSystem::defaultMaterial;
 Shader* RenderSystem::defaultShader;
 ```
 
-<br><br/>
-## Render the current frame.
 
-> Draw the current frame as it stands.
+<br><br/>
+## Drawing a frame.
+
+> Draw the current frame as it stands in the scene.
 ```c++
 void RenderSystem::RenderFrame(float deltaTime);
 ```
