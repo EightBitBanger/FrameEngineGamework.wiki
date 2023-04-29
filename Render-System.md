@@ -105,3 +105,27 @@ std::vector<std::string> GetGLErrorCodes(std::string errorLocationString);
 
 
 
+
+<br><br/>
+## Default rendering objects
+
+> Pointer to a default material object.
+```c++
+Material* RenderSystem::defaultMaterial;
+```
+> Pointer to a default GLSL shader object.
+```c++
+Shader* RenderSystem::defaultShader;
+```
+
+<br><br/>
+## Currently used asset pointers
+
+> Pointer to the current sky object used during rendering.
+```c++
+Sky* RenderSystem::skyMain;
+```
+> Pointer to the current camera object used during rendering.
+```c++
+Camera* RenderSystem::cameraMain;
+```
