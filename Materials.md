@@ -3,50 +3,73 @@ Material objects provide texture and color information to the render pipeline fo
 
 
 <br><br/>
+## Color
+
+> Color value to add to the mesh during rendering.
+```c++
+Color Material::color;
+```
+
+
+
+<br><br/>
 ## Texture
+
+> Texture image width.
+```c++
+unsigned int Material::width;
+```
+> Texture image height.
+```c++
+unsigned int Material::height;
+```
 
 > Upload the texture buffer onto the GPU.
 ```c++
-void UpdateTextureBuffer(void* textureData);
+void Material::UpdateTextureBuffer(void* textureData);
 ```
+
+
 
 <br><br/>
 ## Depth testing
 
 > Enable/disable depth testing.
 ```c++
-void EnableDepthTest(void);
-void DisableDepthTest(void);
+void Material::EnableDepthTest(void);
+void Material::DisableDepthTest(void);
 ```
 > Set the depth testing function.
 ```c++
-void SetDepthFunction(GLint func);
+void Material::SetDepthFunction(GLint func);
 ```
+
 
 <br><br/>
 ## Face culling
 
 > Enable/disable face culling.
 ```c++
-void EnableCulling(void);
-void DisableCulling(void);
+void Material::EnableCulling(void);
+void Material::DisableCulling(void);
 ```
 > Set the size which will be culled during rendering.
 ```c++
-void SetFaceCullingSide(GLint side);
+void Material::SetFaceCullingSide(GLint side);
 ```
 > Set the winding direction for drawing triangles.
 ```c++
-void SetFaceWindingOrder(GLint direction);
+void Material::SetFaceWindingOrder(GLint direction);
 ```
+
 
 <br><br/>
 ## Color blending
 
 > Enable/disable blending.
 ```c++
-void EnableBlending(void);
-void DisableBlending(void);
+void Material::EnableBlending(void);
+void Material::DisableBlending(void);
 ```
 
 ### Blend sources / destinations
@@ -69,12 +92,13 @@ void DisableBlending(void);
 
 > Set blending source and destination.
 ```c++
-void SetBlending(GLint src, GLint dest);
+void Material::SetBlending(GLint src, GLint dest);
 ```
 > Set blending source and destination with alpha.
 ```c++
-void SetBlendingAlpha(GLint srca, GLint desta);
+void Material::SetBlendingAlpha(GLint srca, GLint desta);
 ```
+
 
 ### Blend functions
 ```c++
@@ -87,5 +111,5 @@ void SetBlendingAlpha(GLint srca, GLint desta);
 
 > Set blending function.
 ```c++
-void SetBlendingFunction(GLint func);
+void Material::SetBlendingFunction(GLint func);
 ```
