@@ -1,6 +1,5 @@
-***
-
 ## Load a resource from a file.
+***
 
 > Load a wavefront model file and assign it a resource tag name.
 ```c++
@@ -16,6 +15,7 @@ bool ResourceManager::LoadShaderGLSL(std::string path, std::string resourceName)
 ```
 
 ## Find a resource by name.
+***
 
 > Find a mesh resource by its resource tag name.
 ```c++
@@ -35,6 +35,7 @@ ColliderTag* ResourceManager::FindColliderTag(std::string name);
 ```
 
 ## Free a loaded resource.
+***
 
 > Destroy and deallocate a mesh model resource by its name.
 ```c++
@@ -54,6 +55,7 @@ void ResourceManager::DestroyAssets(void);
 ```
 
 ## Create an object from a loaded resource.
+***
 
 > Create a render mesh object from a mesh resource tag.
 ```c++
@@ -73,6 +75,7 @@ rp3d::BoxShape* ResourceManager::GetColliderFromTag(std::string name);
 ```
 
 ## Load a scene from a ".scene" file.
+***
 
 > Load a ".scene" file. Scene files construct scenes on load from definition and location files.
 ```c++
