@@ -3,14 +3,6 @@ The mesh object abstracts out the complexities of sub meshes and vertex buffers.
 
 
 <br><br/>
-## Attachments
-
-> Pointer to an attached shader object.
-```c++
-Shader* shader;
-```
-
-<br><br/>
 ## Setting up the mesh
 
 > Reallocate new memory on the GPU.
@@ -120,4 +112,12 @@ bool ChangeSubMeshPosition(unsigned int index, float x, float y, float z);
 > Fully re upload the vertex buffer into the GPU buffer.
 ```c++
 void UpdateMesh(void);
+```
+
+<br><br/>
+## Attachments
+
+> Pointer to an attached shader object.
+```c++
+Shader* shader;
 ```
