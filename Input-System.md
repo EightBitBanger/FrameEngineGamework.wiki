@@ -20,6 +20,34 @@ bool CheckKeyCurrent(int keyid);
 
 
 <br><br/>
+## Check mouse input
+
+> Check if the left mouse button is pressed.
+```c++
+bool CheckMouseLeftPressed(void);
+```
+> Check if the right mouse button is pressed.
+```c++
+bool CheckMouseRightPressed(void);
+```
+> Check if the left mouse button is release.
+```c++
+bool CheckMouseLeftReleased(void);
+```
+> Check if the right mouse button is release.
+```c++
+bool CheckMouseRightReleased(void);
+```
+
+
+
+
+
+
+
+
+
+<br><br/>
 ## Clear keyboard input
 
 > Clear the key state of the key index ID.
@@ -39,25 +67,19 @@ void ClearKeyReleased(int keyid);
 void ClearKeyCurrent(int keyid);
 ```
 
-<br><br/>
-## Clear all keyboard input states
 
-> Clear all key states.
+<br><br/>
+## Clear mouse input
+
+> Clear the state of the left mouse button.
 ```c++
-void ClearKeys(void);
+void ClearMouseLeft(void);
 ```
-> Clear pressed key states.
+> Clear the state of the right mouse button.
 ```c++
-void ClearKeysPressed(void);
+void ClearMouseRight(void);
 ```
-> Clear released key states.
-```c++
-void ClearKeysReleased(void);
-```
-> Clear current key states.
-```c++
-void ClearKeysCurrent(void);
-```
+
 
 
 <br><br/>
@@ -74,25 +96,6 @@ void SetKeyReleased(int keyid);
 
 
 
-<br><br/>
-## Check mouse input
-
-> Check if the left mouse button is pressed.
-```c++
-bool CheckMouseLeftPressed(void);
-```
-> Check if the right mouse button is pressed.
-```c++
-bool CheckMouseRightPressed(void);
-```
-> Check if the left mouse button is release.
-```c++
-bool CheckMouseLeftReleased(void);
-```
-> Check if the right mouse button is release.
-```c++
-bool CheckMouseRightReleased(void);
-```
 
 
 <br><br/>
@@ -117,14 +120,21 @@ void SetMouseRightReleased(bool State);
 
 
 <br><br/>
-## Clear mouse input
+## Clear all keyboard input states
 
-> Clear the state of the left mouse button.
+> Clear all key states.
 ```c++
-void ClearMouseLeft(void);
+void ClearKeys(void);
 ```
-> Clear the state of the right mouse button.
+> Clear pressed key states.
 ```c++
-void ClearMouseRight(void);
+void ClearKeysPressed(void);
 ```
-
+> Clear released key states.
+```c++
+void ClearKeysReleased(void);
+```
+> Clear current key states.
+```c++
+void ClearKeysCurrent(void);
+```
