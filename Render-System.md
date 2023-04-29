@@ -100,14 +100,6 @@ Scene*       RenderSystem::GetRenderQueueScene(unsigned int index);
 ```
 
 <br><br/>
-## Check openGL errors
-
-> Return a list of any and all openGL error codes.
-```c++
-std::vector<std::string> RenderSystem::GetGLErrorCodes(std::string errorLocationString);
-```
-
-<br><br/>
 ## Default rendering objects
 
 > Pointer to a default material object.
@@ -139,3 +131,10 @@ Camera* RenderSystem::cameraMain;
 void RenderSystem::RenderFrame(float deltaTime);
 ```
 
+<br><br/>
+## Check openGL errors
+
+> Return a list of any and all openGL error codes.
+```c++
+std::vector<std::string> RenderSystem::GetGLErrorCodes(std::string errorLocationString);
+```
