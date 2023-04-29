@@ -63,7 +63,7 @@ void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 void EnableGravity(bool enabled);
 ```
 
-### Physical parameters
+### Weight
 
 > Set the rigid body mass.
 ```c++
