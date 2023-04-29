@@ -4,86 +4,86 @@
 
 > Load a wavefront model file and assign it a resource tag name.
 ```c++
-bool LoadWaveFront(std::string path, std::string resourceName);
+bool ResourceManager::LoadWaveFront(std::string path, std::string resourceName);
 ```
 > Load a texture image file and assign it a resource tag name.
 ```c++
-bool LoadTexture(std::string path, std::string resourceName);
+bool ResourceManager::LoadTexture(std::string path, std::string resourceName);
 ```
 > Load a GLSL shader file and assign it a resource tag name.
 ```c++
-bool LoadShaderGLSL(std::string path, std::string resourceName);
+bool ResourceManager::LoadShaderGLSL(std::string path, std::string resourceName);
 ```
 
 ## Find a resource by name.
 
 > Find a mesh resource by its resource tag name.
 ```c++
-MeshTag* FindMeshTag(std::string name);
+MeshTag* ResourceManager::FindMeshTag(std::string name);
 ```
 > Find a texture resource by its resource tag name.
 ```c++
-TextureTag* FindTextureTag(std::string name);
+TextureTag* ResourceManager::FindTextureTag(std::string name);
 ```
 > Find a shader resource by its resource tag name.
 ```c++
-ShaderTag* FindShaderTag(std::string name);
+ShaderTag* ResourceManager::FindShaderTag(std::string name);
 ```
 > Find a resource by its resource tag name.
 ```c++
-ColliderTag* FindColliderTag(std::string name);
+ColliderTag* ResourceManager::FindColliderTag(std::string name);
 ```
 
 ## Free a loaded resource.
 
 > Destroy and deallocate a mesh model resource by its name.
 ```c++
-bool UnloadMeshTag(std::string name);
+bool ResourceManager::UnloadMeshTag(std::string name);
 ```
 > Destroy and deallocate a texture image resource by its name.
 ```c++
-bool UnloadTextureTag(std::string name);
+bool ResourceManager::UnloadTextureTag(std::string name);
 ```
 > Destroy and deallocate a shader program resource by its name.
 ```c++
-bool UnloadShaderTag(std::string name);
+bool ResourceManager::UnloadShaderTag(std::string name);
 ```
 > Purge all assets loaded in the resource system.
 ```c++
-void DestroyAssets(void);
+void ResourceManager::DestroyAssets(void);
 ```
 
 ## Create an object from a loaded resource.
 
 > Create a render mesh object from a mesh resource tag.
 ```c++
-Mesh* CreateMeshFromTag(std::string name);
+Mesh* ResourceManager::CreateMeshFromTag(std::string name);
 ```
 > Create a material object from a texture image resource tag.
 ```c++
-Material* CreateMaterialFromTag(std::string name);
+Material* ResourceManager::CreateMaterialFromTag(std::string name);
 ```
 > Create a shader object from a GLSL shader resource tag.
 ```c++
-Shader* CreateShaderFromTag(std::string name);
+Shader* ResourceManager::CreateShaderFromTag(std::string name);
 ```
 > Get a physics collision shape from a collider resource tag.
 ```c++
-rp3d::BoxShape* GetColliderFromTag(std::string name);
+rp3d::BoxShape* ResourceManager::GetColliderFromTag(std::string name);
 ```
 
 ## Load a scene from a ".scene" file.
 
 > Load a ".scene" file. Scene files construct scenes on load from definition and location files.
 ```c++
-bool LoadScene(std::string path);
+bool ResourceManager::LoadScene(std::string path);
 ```
 > Definition files initiate and define resources for use within the engine.
 ```c++
-bool LoadDefinitions(std::string path);
+bool ResourceManager::LoadDefinitions(std::string path);
 ```
 > Locations files place and structure objects within the scene.
 ```c++
-bool LoadLocations(std::string path);
+bool ResourceManager::LoadLocations(std::string path);
 ```
 
