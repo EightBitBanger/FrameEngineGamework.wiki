@@ -1,54 +1,125 @@
+## Overview
+The input system provides the application with user input from human input devices. Keyboard keys can be queried, as well as mouse input.
 
+<br><br/>
+## Check keyboard input
 
-/// Set a pressed key state on the key ID index.
-void SetKeyPressed(int keyid);
-/// Set a released key state on the key ID index.
-void SetKeyReleased(int keyid);
-
-/// Check if a key is currently pressed.
+> Check if a key is currently pressed.
+```c++
 bool CheckKeyPressed(int keyid);
-/// Check if a key is currently released.
+```
+> Check if a key is currently released.
+```c++
 bool CheckKeyReleased(int keyid);
-/// Check if a key is currently being held down.
+```
+> Check if a key is currently being held down.
+```c++
 bool CheckKeyCurrent(int keyid);
+```
 
-/// Set the left mouse button to a pressed state.
-void SetMouseLeftPressed(bool State);
-/// Set the right mouse button to a pressed state.
-void SetMouseRightPressed(bool State);
-/// Set the left mouse button to a release state.
-void SetMouseLeftReleased(bool State);
-/// Set the right mouse button to a release state.
-void SetMouseRightReleased(bool State);
+<br><br/>
+## Check mouse input
 
-/// Check if the left mouse button is pressed.
+> Check if the left mouse button is pressed.
+```c++
 bool CheckMouseLeftPressed(void);
-/// Check if the right mouse button is pressed.
+```
+> Check if the right mouse button is pressed.
+```c++
 bool CheckMouseRightPressed(void);
-/// Check if the left mouse button is release.
+```
+> Check if the left mouse button is release.
+```c++
 bool CheckMouseLeftReleased(void);
-/// Check if the right mouse button is release.
+```
+> Check if the right mouse button is release.
+```c++
 bool CheckMouseRightReleased(void);
+```
 
-/// Clear the state of the left mouse button.
-void ClearMouseLeft(void);
-/// Clear the state of the right mouse button.
-void ClearMouseRight(void);
 
-/// Clear the key state of the key index ID.
+<br><br/>
+## Clear keyboard input
+
+> Clear the key state of the key index ID.
+```c++
 void ClearKey(int keyid);
-/// Clear the pressed key state of the key index ID.
+```
+> Clear the pressed key state of the key index ID.
+```c++
 void ClearKeyPressed(int keyid);
-/// Clear the released key state of the key index ID.
+```
+> Clear the released key state of the key index ID.
+```c++
 void ClearKeyReleased(int keyid);
-/// Clear the current key state of the key index ID.
+```
+> Clear the current key state of the key index ID.
+```c++
 void ClearKeyCurrent(int keyid);
+```
 
-/// Clear all key states.
+
+<br><br/>
+## Clear mouse input
+
+> Clear the state of the left mouse button.
+```c++
+void ClearMouseLeft(void);
+```
+> Clear the state of the right mouse button.
+```c++
+void ClearMouseRight(void);
+```
+
+<br><br/>
+## Clear keyboard input states
+
+> Clear all key states.
+```c++
 void ClearKeys(void);
-/// Clear pressed key states.
+```
+> Clear pressed key states.
+```c++
 void ClearKeysPressed(void);
-/// Clear released key states.
+```
+> Clear released key states.
+```c++
 void ClearKeysReleased(void);
-/// Clear current key states.
+```
+> Clear current key states.
+```c++
 void ClearKeysCurrent(void);
+```
+
+<br><br/>
+## Set keyboard input states directly
+
+> Set a pressed key state on the key ID index.
+```c++
+void SetKeyPressed(int keyid);
+```
+> Set a released key state on the key ID index.
+```c++
+void SetKeyReleased(int keyid);
+```
+
+
+<br><br/>
+## Set mouse input states directly
+
+> Set the left mouse button to a pressed state.
+```c++
+void SetMouseLeftPressed(bool State);
+```
+> Set the right mouse button to a pressed state.
+```c++
+void SetMouseRightPressed(bool State);
+```
+> Set the left mouse button to a release state.
+```c++
+void SetMouseLeftReleased(bool State);
+```
+> Set the right mouse button to a release state.
+```c++
+void SetMouseRightReleased(bool State);
+```
