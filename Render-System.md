@@ -120,7 +120,7 @@ Shader* RenderSystem::defaultShader;
 ```
 
 <br><br/>
-## Currently used asset pointers
+## Rendering asset pointers
 
 > Pointer to the current sky object used during rendering.
 ```c++
