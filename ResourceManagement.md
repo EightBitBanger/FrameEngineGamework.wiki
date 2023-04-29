@@ -1,4 +1,9 @@
-> Prepare the loading system.
+
+***
+***
+***
+## Resource system 
+> Initiate must be called before the resource management system can be used.
 ```c++
 void Initiate(void);
 ```
