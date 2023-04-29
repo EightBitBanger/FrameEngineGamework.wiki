@@ -1,0 +1,110 @@
+## Overview
+The mesh object abstracts out the complexities of sub meshes and vertex buffers. This complexity is simplified down to a few functions. The mesh object can have an attached shader to draw the associated vertex buffer.
+
+
+<br><br/>
+## Attachments
+
+> Pointer to an attached shader object.
+```c++
+Shader* shader;
+```
+
+### Setting up the mesh
+> Reallocate new memory on the GPU.
+```c++
+void Reallocate(unsigned int newBufferSize);
+```
+
+> Set the primitive drawing type for the vertex data.
+```c++
+void SetPrimitive(int primitiveType);
+```
+
+> Set and enable a vertex attribute layout.
+```c++
+void SetAttribute(int index, int attributeCount, int vertexSize, int byteOffset);
+```
+> Disable a vertex attribute.
+```c++
+void DisableAttribute(int index);
+```
+
+> Load vertex buffer data onto the GPU.
+```c++
+void LoadVertexBuffer(Vertex* bufferData, int vertexCount);
+```
+> Load index buffer data onto the GPU.
+```c++
+void LoadIndexBuffer(Index* bufferData, int indexCount);
+```
+
+> Bind the mesh buffer for rendering.
+```c++
+void Bind(void);
+```
+> Run a draw call on this vertex buffer.
+```c++
+void DrawVertexArray(void);
+```
+> Run a draw call on this index buffer.
+```c++
+void DrawIndexArray(void);
+```
+
+> Return the number of sub meshes in this vertex buffer.
+```c++
+unsigned int GetSubMeshCount(void);
+```
+> Add a plain sub mesh to the vertex buffer.
+```c++
+void AddPlain(float x, float y, float z, float width, float height, Color color);
+```
+> Add a sub divided plain sub mesh to the vertex buffer.
+```c++
+void AddPlainSubDivided(float x, float y, float z, float width, float height, Color color, unsigned int widthSub, unsigned int heightSub);
+```
+
+> Add a wall sub mesh to the vertex buffer.
+```c++
+void AddWall(float x, float y, float z, float width, float height, Color color);
+```
+> Add a sub divided wall sub mesh to the vertex buffer.
+```c++
+void AddWallSubDivided(float x, float y, float z, float width, float height, Color color, unsigned int widthSub, unsigned int heightSub);
+```
+
+> Add a sub mesh into this vertex buffer.
+```c++
+bool AddSubMesh(float x, float y, float z, SubMesh& mesh);
+```
+> Add a vertex buffer directly into this vertex buffer.
+```c++
+bool AddSubMesh(float x, float y, float z, std::vector<Vertex>& vrtxBuffer, std::vector<Index>& indxBuffer);
+```
+
+> Remove a sub mesh from this vertex buffer.
+```c++
+bool RemoveSubMesh(unsigned int index);
+```
+> Copy this vertex buffer into a sub mesh.
+```c++
+bool CopySubMesh(unsigned int index, SubMesh& mesh);
+```
+> Copy this vertex buffer directly into a vertex buffer.
+```c++
+bool CopySubMesh(unsigned int index, std::vector<Vertex>& vrtxBuffer, std::vector<Index>& indxBuffer);
+```
+
+> Update the color of a sub mesh.
+```c++
+bool ChangeSubMeshColor(unsigned int index, Color newColor);
+```
+> Update the position of a sub mesh.
+```c++
+bool ChangeSubMeshPosition(unsigned int index, float x, float y, float z);
+```
+> Fully re upload the vertex buffer into the GPU buffer.
+```c++
+void UpdateMesh(void);
+```
