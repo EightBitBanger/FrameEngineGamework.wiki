@@ -10,7 +10,9 @@ The mesh object abstracts out the complexities of sub meshes and vertex buffers.
 Shader* shader;
 ```
 
-### Setting up the mesh
+<br><br/>
+## Setting up the mesh
+
 > Reallocate new memory on the GPU.
 ```c++
 void Reallocate(unsigned int newBufferSize);
@@ -39,6 +41,9 @@ void LoadVertexBuffer(Vertex* bufferData, int vertexCount);
 void LoadIndexBuffer(Index* bufferData, int indexCount);
 ```
 
+<br><br/>
+## Rendering the vertex buffer
+
 > Bind the mesh buffer for rendering.
 ```c++
 void Bind(void);
@@ -52,10 +57,9 @@ void DrawVertexArray(void);
 void DrawIndexArray(void);
 ```
 
-> Return the number of sub meshes in this vertex buffer.
-```c++
-unsigned int GetSubMeshCount(void);
-```
+<br><br/>
+## Generating primitives
+
 > Add a plain sub mesh to the vertex buffer.
 ```c++
 void AddPlain(float x, float y, float z, float width, float height, Color color);
@@ -74,6 +78,9 @@ void AddWall(float x, float y, float z, float width, float height, Color color);
 void AddWallSubDivided(float x, float y, float z, float width, float height, Color color, unsigned int widthSub, unsigned int heightSub);
 ```
 
+<br><br/>
+## Sub meshes
+
 > Add a sub mesh into this vertex buffer.
 ```c++
 bool AddSubMesh(float x, float y, float z, SubMesh& mesh);
@@ -82,10 +89,13 @@ bool AddSubMesh(float x, float y, float z, SubMesh& mesh);
 ```c++
 bool AddSubMesh(float x, float y, float z, std::vector<Vertex>& vrtxBuffer, std::vector<Index>& indxBuffer);
 ```
-
 > Remove a sub mesh from this vertex buffer.
 ```c++
 bool RemoveSubMesh(unsigned int index);
+```
+> Return the number of sub meshes in this vertex buffer.
+```c++
+unsigned int GetSubMeshCount(void);
 ```
 > Copy this vertex buffer into a sub mesh.
 ```c++
@@ -95,6 +105,9 @@ bool CopySubMesh(unsigned int index, SubMesh& mesh);
 ```c++
 bool CopySubMesh(unsigned int index, std::vector<Vertex>& vrtxBuffer, std::vector<Index>& indxBuffer);
 ```
+
+<br><br/>
+## Updating sub meshes
 
 > Update the color of a sub mesh.
 ```c++
