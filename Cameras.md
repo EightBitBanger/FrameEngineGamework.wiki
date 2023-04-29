@@ -19,14 +19,19 @@ void MouseLook(float deltaTime, int mouseResetX, int mouseResetY);
 void SetMouseCenter(int mouseResetX, int mouseResetY);
 ```
 
-<br><br/>
-## Camera angles
 
-> Get the camera looking angles.
+<br><br/>
+## Attachment pointers
+
+> Script component pointer.
 ```c++
-float GetPitch(void);
-float GetYaw(float pitch);
+Script* script;
 ```
+> Rigid body component pointer.
+```c++
+rp3d::RigidBody* rigidBody;
+```
+
 
 <br><br/>
 ## Camera physics
