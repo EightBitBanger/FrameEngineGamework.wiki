@@ -4,13 +4,14 @@ This game engine framework aims to provides a simple interface with more complex
 
 <br><br/>
 ## Core engine
-* [Resource management](Resource Management)
-* [Render system](Render System)
-* [Physics system](Physics System)
-* [Input system](Input system)
+* [Resources](Resource Management)
+* [Renderer](Render System)
+* [Physics](Physics System)
+* [Input](Input system)
 
 ## Types
-* [Color](Colors)
+* [Color](Color)
+* [Transform](Transform)
 
 ## Components
 * [Camera](Camera)
