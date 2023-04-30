@@ -1,6 +1,7 @@
 ## Overview
 The resource manager loads and allocates memory for assets used by other systems. Files will be loaded in and organized as resource tags. Each tag has a name and can be identified by the name that was provided when loading. Duplicate resource names are not permitted unless the resource types are different.
 
+
 <br><br/>
 
 ## Load a resource from a file.
