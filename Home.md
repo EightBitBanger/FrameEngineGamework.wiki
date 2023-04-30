@@ -13,13 +13,13 @@ This game engine framework aims to provides a simple interface with more complex
 * [Color](Colors)
 
 ## Components
-* [Camera](Cameras)
-* [Entity](Entities)
-* [Mesh](Meshes)
-* [Material](Materials)
-* [Shader](Shaders)
-* [Scene](Scenes)
-* [Script](Scripts)
+* [Camera](Camera)
+* [Entity](Entity)
+* [Mesh](Mesh)
+* [Material](Material)
+* [Shader](Shader)
+* [Scene](Scene)
+* [Script](Script)
 
 
 
