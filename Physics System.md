@@ -3,7 +3,7 @@ This framework uses ReactPhysics3D to simulate physical interaction. The physics
 
 
 <br><br/>
-## Setup the physics world
+## Setting up the physics world
 
 > Physics engine factory singleton.
 ```c++
