@@ -24,7 +24,7 @@ void PhysicsSystem::SetWorldGravity(float x, float y, float z);
 > Rigid bodies represent physical objects in the world simulation.
 ```c++
 rp3d::RigidBody* PhysicsSystem::CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
-void PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
+void             PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 ```
 
 <br><br/>
