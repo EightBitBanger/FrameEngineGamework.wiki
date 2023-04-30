@@ -7,15 +7,15 @@ This framework uses <a href="https://github.com/DanielChappuis/reactphysics3d">R
 
 > Physics engine factory singleton.
 ```c++
-rp3d::PhysicsCommon common;
+rp3d::PhysicsCommon PhysicsSystem::common;
 ```
 > Pointer to the main physics world simulation.
 ```c++
-rp3d::PhysicsWorld* world;
+rp3d::PhysicsWorld* PhysicsSystem::world;
 ```
 > Set the gravity for the world simulation.
 ```c++
-void SetWorldGravity(float x, float y, float z);
+void PhysicsSystem::SetWorldGravity(float x, float y, float z);
 ```
 
 <br><br/>
@@ -23,8 +23,8 @@ void SetWorldGravity(float x, float y, float z);
 
 > Rigid bodies represent physical objects in the world simulation.
 ```c++
-rp3d::RigidBody* CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
-void DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
+rp3d::RigidBody* PhysicsSystem::CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
+void PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 ```
 
 <br><br/>
@@ -32,13 +32,13 @@ void DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 
 > Create a box collider scaled by xscale, yscale, zscale.
 ```c++
-rp3d::BoxShape*     CreateColliderBox(float xscale, float yscale, float zscale);
+rp3d::BoxShape* PhysicsSystem::CreateColliderBox(float xscale, float yscale, float zscale);
 ```
 > Create a sphere collider scaled by radius.
 ```c++
-rp3d::SphereShape*  CreateColliderSphere(float radius);
+rp3d::SphereShape* PhysicsSystem::CreateColliderSphere(float radius);
 ```
 > Create a capsule collider scaled by radius and height.
 ```c++
-rp3d::CapsuleShape* CreateColliderCapsule(float radius, float height);
+rp3d::CapsuleShape* PhysicsSystem::CreateColliderCapsule(float radius, float height);
 ```
