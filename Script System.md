@@ -5,6 +5,9 @@ per frame. The script functions are pointers to user defined script functions.
 <br><br/>
 ##
 
+
+## Components
+
 > Create a script object and return its pointer.
 ```c++
 Script* ScriptSystem::CreateScript(void);
