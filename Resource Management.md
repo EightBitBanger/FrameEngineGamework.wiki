@@ -60,7 +60,7 @@ void ResourceManager::DestroyAssets(void);
 ```
 
 <br><br/>
-## Create an object from a loaded resource.
+## Create a component from a loaded resource.
 
 > Create a render mesh object from a mesh resource tag.
 ```c++
