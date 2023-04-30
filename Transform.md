@@ -25,7 +25,7 @@ glm::vec3 scale;
 Transform* parent;
 ```
 
-> Pointer to a parent transform. Can be ignored with nullptr.
+> Vector array of child transform pointers.
 ```c++
 std::vector<Transform*> child;
 ```
@@ -38,6 +38,9 @@ void ChildAdd(Transform* transform);
 ```c++
 bool ChildRemove(Transform* transform);
 ```
+
+<br><br/>
+## Identity transform
 
 > Return an identity transform.
 ```c++
