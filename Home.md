@@ -7,7 +7,7 @@ This game engine framework aims to provides a simple interface with more complex
 * [Resources](Resource Management)
 * [Renderer](Render System)
 * [Physics](Physics System)
-* [Input](Input system)
+* [Input](Input System)
 
 ## Types
 * [Color](Color)
