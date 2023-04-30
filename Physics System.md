@@ -19,7 +19,7 @@ void PhysicsSystem::SetWorldGravity(float x, float y, float z);
 ```
 
 <br><br/>
-## Rigid bodies
+## Components
 
 > Rigid bodies represent physical objects in the world simulation.
 ```c++
