@@ -1,5 +1,5 @@
 ## Overview
-This framework uses ReactPhysics3D to simulate physical interaction. The physics engine is lightly wrapped by the physics system which provides simpler functions pertaining to rigid bodies and collider objects.
+This framework uses <a href="https://github.com/DanielChappuis/reactphysics3d">ReactPhysics3D</a>⁭ to simulate physical interaction. The physics engine is lightly wrapped by the physics system which provides simpler functions pertaining to rigid bodies and collider objects.
 
 
 <br><br/>
