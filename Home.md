@@ -1,13 +1,9 @@
 
-## Core engine
+## Core engine systems
 * [Resources](Resource Management)
 * [Renderer](Render System)
 * [Physics](Physics System)
 * [Input](Input System)
-
-## Types
-* [Color](Color)
-* [Transform](Transform)
 
 ## Components
 * [Camera](Camera)
@@ -18,5 +14,8 @@
 * [Scene](Scene)
 * [Script](Script)
 
+## Types
+* [Color](Color)
+* [Transform](Transform)
 
 
