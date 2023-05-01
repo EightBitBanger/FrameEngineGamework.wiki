@@ -27,6 +27,24 @@ void Mesh::LoadVertexBuffer(Vertex* bufferData, int vertexCount);
 void Mesh::LoadIndexBuffer(Index* bufferData, int indexCount);
 ```
 
+
+<br><br/>
+## Attachments
+
+> Attach a shader object to the mesh.
+```c++
+void Shader::AttachShader(Shader* shaderPtr);
+```
+> Detach the shader object from the mesh.
+```c++
+void Shader::DetachShader(void);
+```
+> Get the attached shader object from the mesh.
+```c++
+Shader* Shader::GetAttachedShader(void);
+```
+
+
 ### Primitive drawing types
 
 ```c++
@@ -127,10 +145,3 @@ bool Mesh::ChangeSubMeshPosition(unsigned int index, float x, float y, float z);
 void Mesh::UpdateMesh(void);
 ```
 
-<br><br/>
-## Attachments
-
-> Pointer to an attached shader object.
-```c++
-Shader* Mesh::shader;
-```
