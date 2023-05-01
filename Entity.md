@@ -9,60 +9,60 @@ The entity object transforms any attached render components. A rigid body object
 
 > Attach a mesh object to the entity.
 ```c++
-void AttachMesh(Mesh* meshPtr);
+void Entity::AttachMesh(Mesh* meshPtr);
 ```
 > Detach the mesh object from the entity.
 ```c++
-void DetachMesh(void);
+void Entity::DetachMesh(void);
 ```
 > Return the attached mesh object.
 ```c++
-Mesh* GetAttachedMesh(void);
+Mesh* Entity::GetAttachedMesh(void);
 ```
 
 ### Material
 
 > Attach a material object to the entity.
 ```c++
-void AttachMaterial(Material* materialPtr);
+void Entity::AttachMaterial(Material* materialPtr);
 ```
 > Detach the material object from the entity.
 ```c++
-void DetachMaterial(void);
+void Entity::DetachMaterial(void);
 ```
 > Return the attached material object.
 ```c++
-Material* GetAttachedMaterial(void);
+Material* Entity::GetAttachedMaterial(void);
 ```
 
 ### Scripts
 
 > Attach a script object to the entity.
 ```c++
-void AttachScript(Script* scriptPtr);
+void Entity::AttachScript(Script* scriptPtr);
 ```
 > Detach the script object from the entity.
 ```c++
-void DetachScript(void);
+void Entity::DetachScript(void);
 ```
 > Return the attached script object.
 ```c++
-Script* GetAttachedScript(void);
+Script* Entity::GetAttachedScript(void);
 ```
 
 ### Rigid bodies
 
 > Attach a rigid body object to the entity.
 ```c++
-void AttachRidigBody(rp3d::RigidBody* rigidBodyPtr);
+void Entity::AttachRidigBody(rp3d::RigidBody* rigidBodyPtr);
 ```
 > Detach the rigid body object from the entity.
 ```c++
-void DetachRidigBody(void);
+void Entity::DetachRidigBody(void);
 ```
 > Return the attached rigid body object.
 ```c++
-rp3d::RigidBody* GetAttachedRidigBody();
+rp3d::RigidBody* Entity::GetAttachedRidigBody();
 ```
 
 
