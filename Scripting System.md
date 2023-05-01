@@ -1,6 +1,5 @@
 ## Overview
-The script system manages and updates script objects. The script function `OnCreate()` will be called once, while `OnUpdate()` will be called once
-per frame. The script functions are pointers to user defined script functions.
+The scripting system manages and updates script objects. The script function `OnCreate()` will be called once, while `OnUpdate()` will be called once per frame. The script functions are pointers to user defined script functions.
 
 <br><br/>
 ##
