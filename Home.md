@@ -5,6 +5,7 @@ The core engine systems will handle allocation and deallocation of component obj
 
 ## Core engine systems
 * [Resources](Resource Management)
+* [Scripting](Scripting System)
 * [Renderer](Render System)
 * [Physics](Physics System)
 * [Input](Input System)
