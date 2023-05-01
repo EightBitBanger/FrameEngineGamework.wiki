@@ -34,7 +34,7 @@ void Camera::DetachScript(void);
 
 > Attach a rigid body object to the camera.
 ```c++
-void Camera::AttachRigidBody(rp3d::RigidBody* rigidBody);
+void Camera::AttachRigidBody(rp3d::RigidBody* rigidBodyPtr);
 ```
 > Detach a rigid body object from the camera.
 ```c++
