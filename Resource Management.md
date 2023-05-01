@@ -42,15 +42,15 @@ ColliderTag* ResourceManager::FindColliderTag(std::string resourceName);
 <br><br/>
 ## Free a loaded resource.
 
-> Destroy and deallocate a mesh model resource by its name.
+> Destroy and deallocate a mesh model resource by its resource tag name.
 ```c++
 bool ResourceManager::UnloadMeshTag(std::string resourceName);
 ```
-> Destroy and deallocate a texture image resource by its name.
+> Destroy and deallocate a texture image resource by its resource tag name.
 ```c++
 bool ResourceManager::UnloadTextureTag(std::string resourceName);
 ```
-> Destroy and deallocate a shader program resource by its name.
+> Destroy and deallocate a shader program resource by its resource tag name.
 ```c++
 bool ResourceManager::UnloadShaderTag(std::string resourceName);
 ```
