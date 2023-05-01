@@ -23,6 +23,8 @@ void Camera::SetMouseCenter(int mouseResetX, int mouseResetY);
 <br><br/>
 ## Attachments
 
+### Scripts
+
 > Attach a script object to the camera.
 ```c++
 void Camera::AttachScript(Script* scriptPtr);
@@ -31,6 +33,12 @@ void Camera::AttachScript(Script* scriptPtr);
 ```c++
 void Camera::DetachScript(void);
 ```
+> Return the currently attached script object.
+```c++
+Script* Camera::GetAttachedScript(void);
+```
+
+### Rigid bodies
 
 > Attach a rigid body object to the camera.
 ```c++
@@ -39,6 +47,10 @@ void Camera::AttachRigidBody(rp3d::RigidBody* rigidBodyPtr);
 > Detach a rigid body object from the camera.
 ```c++
 void Camera::DetachRigidBody(void);
+```
+> Return the currently attached script object.
+```c++
+rp3d::RigidBody* Camera::GetAttachedRigidBody(void);
 ```
 
 
