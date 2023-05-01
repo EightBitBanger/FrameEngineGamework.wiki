@@ -28,23 +28,6 @@ void Mesh::LoadIndexBuffer(Index* bufferData, int indexCount);
 ```
 
 
-<br><br/>
-## Attachments
-
-> Attach a shader object to the mesh.
-```c++
-void Shader::AttachShader(Shader* shaderPtr);
-```
-> Detach the shader object from the mesh.
-```c++
-void Shader::DetachShader(void);
-```
-> Get the attached shader object from the mesh.
-```c++
-Shader* Shader::GetAttachedShader(void);
-```
-
-
 ### Primitive drawing types
 
 ```c++
@@ -65,6 +48,23 @@ Shader* Shader::GetAttachedShader(void);
 > Set the primitive drawing type for the vertex data.
 ```c++
 void Mesh::SetPrimitive(int primitiveType);
+```
+
+
+<br><br/>
+## Attachments
+
+> Attach a shader object to the mesh.
+```c++
+void Shader::AttachShader(Shader* shaderPtr);
+```
+> Detach the shader object from the mesh.
+```c++
+void Shader::DetachShader(void);
+```
+> Get the attached shader object from the mesh.
+```c++
+Shader* Shader::GetAttachedShader(void);
 ```
 
 
