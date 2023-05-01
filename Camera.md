@@ -23,14 +23,24 @@ void Camera::SetMouseCenter(int mouseResetX, int mouseResetY);
 <br><br/>
 ## Attachments
 
-> Pointer to a user script object.
+> Attach a script object to the camera.
 ```c++
-Script* Camera::script;
+void Camera::AttachScript(Script* scriptPtr);
 ```
-> Pointer to an attached rigid body object.
+/// Detach a script object from the camera.
 ```c++
-rp3d::RigidBody* Camera::rigidBody;
+void Camera::DetachScript(void);
 ```
+
+/// Attach a rigid body object to the camera.
+```c++
+void Camera::AttachRigidBody(rp3d::RigidBody* rigidBody);
+```
+/// Detach a rigid body object from the camera.
+```c++
+void Camera::DetachRigidBody(void);
+```
+
 
 
 <br><br/>
@@ -50,6 +60,7 @@ void Camera::AddForce(float x, float y, float z);
 void Camera::AddTorque(float x, float y, float z);
 ```
 
+
 ### Colliders
 
 > Add a collider from a resource tag at the offset position x, y, z.
@@ -60,6 +71,7 @@ void Camera::AddCollider(ColliderTag* colliderTag, float x, float y, float z);
 ```c++
 void Camera::AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 ```
+
 
 ### Gravity
 
