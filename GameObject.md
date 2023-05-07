@@ -3,6 +3,7 @@ The game object provides a container for component objects.
 
 <br><br/>
 
+## Object elements
 
 > Object name
 ```c++
