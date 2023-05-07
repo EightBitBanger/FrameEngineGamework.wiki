@@ -10,7 +10,7 @@ The core engine systems will handle allocation and deallocation of component obj
 * [Physics](Physics System)
 * [Input](Input System)
 
-## Components
+## Objects
 * [Camera](Camera)
 * [Entity](Entity)
 * [Mesh](Mesh)
