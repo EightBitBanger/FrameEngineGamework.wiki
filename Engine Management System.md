@@ -1,6 +1,13 @@
 ## Overview
 The engine system manager provides the upper most engine API for creating and managing lower level systems and objects.
 
+> The Engine system manager can be accessed though the following singleton.
+```c++
+extern EngineSystemManager Engine;
+
+Engine.
+```
+
 
 <br><br/>
 ## Game objects
@@ -8,37 +15,48 @@ The engine system manager provides the upper most engine API for creating and ma
 
 > Create a game object and return its pointer.
 ```c++
-GameObject* CreateGameObject(void);
+GameObject* EngineSystemManager::CreateGameObject(void);
 ```
 > Destroy a game object.
 ```c++
-void DestroyGameObject(GameObject* gameObjectPtr);
+void EngineSystemManager::DestroyGameObject(GameObject* gameObjectPtr);
 ```
 
 
 <br><br/>
 ## Components
 
+### Defined component types
+```c++
+COMPONENT_TYPE_RENDERER
+COMPONENT_TYPE_RIGIDBODY
+COMPONENT_TYPE_SCRIPT
+COMPONENT_TYPE_CAMERA
+```
+
 > Create a component object with initial type information and return its pointer.
 ```c++
-Component* CreateComponent(unsigned int component_type);
+Component* EngineSystemManager::CreateComponent(unsigned int component_type);
 ```
 > Destroy a component object.
 ```c++
-void DestroyComponent(Component* componentPtr);
+void EngineSystemManager::DestroyComponent(Component* componentPtr);
 ```
 
 
 <br><br/>
-## Component objects
+## Special game objects and components
 
-> Create an entity renderer component and return its pointer.
+> Create a camera controller game object and return its pointer.
+>
+> Note: Game object will have a camera component and a scripting component.
 ```c++
-Entity* CreateEntityRenderer(Mesh* meshPtr, Material* materialPtr);
+GameObject* EngineSystemManager::CreateCameraController(float x=0, float y=0, float z=0);
 ```
-> Destroy an entity renderer component.
+
+> Create an entity renderer component from a mesh and a material and return its pointer.
 ```c++
-void DestroyEntityRenderer(Entity* entityPtr);
+Component* EngineSystemManager::CreateComponentEntityRenderer(Mesh* meshPtr, Material* materialPtr);
 ```
 
 
@@ -47,5 +65,5 @@ void DestroyEntityRenderer(Entity* entityPtr);
 
 > Create a camera controller game object and return its pointer. This game object will come with a camera and a script component.
 ```c++
-GameObject* CreateCameraController(float x=0, float y=0, float z=0);
+GameObject* EngineSystemManager::CreateCameraController(float x=0, float y=0, float z=0);
 ```
