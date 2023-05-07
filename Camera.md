@@ -3,6 +3,14 @@ The camera object sets a projection angle for rendering. The camera has a transf
 
 
 <br><br/>
+
+## Transform
+> A camera can be transformed through the camera`s transform type.
+```c++
+Transform Camera::transform;
+```
+
+
 ## Mouse look
 
 > Enable/disable mouse look.
