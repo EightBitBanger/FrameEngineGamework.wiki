@@ -1,7 +1,7 @@
 ## Overview
 The engine system manager provides the upper most engine API for creating and managing lower level systems and objects.
 
-> The Engine system manager can be accessed though the following singleton.
+> The engine system manager can be accessed though the following singleton.
 ```c++
 extern EngineSystemManager Engine;
 
