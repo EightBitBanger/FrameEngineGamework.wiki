@@ -9,6 +9,12 @@ Scene object handle groups of entities to help abstract out complex world scenes
 ```c++
 Entity* GetEntity(unsigned int index);
 ```
+> Return the number of entities in this scene.
+```c++
+unsigned int GetRenderQueueSize(void);
+```
+
+
 > Add an entity to this scene.
 ```c++
 void AddToSceneRoot(Entity* entity);
@@ -16,8 +22,4 @@ void AddToSceneRoot(Entity* entity);
 > Remove an entity from this scene.
 ```c++
 bool RemoveFromSceneRoot(Entity* entity);
-```
-> Return the number of entities in this scene.
-```c++
-unsigned int GetRenderQueueSize(void);
 ```
