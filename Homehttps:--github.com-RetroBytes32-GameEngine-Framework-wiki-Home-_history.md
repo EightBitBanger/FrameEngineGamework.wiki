@@ -9,6 +9,10 @@ The core engine systems will handle allocation and deallocation of component obj
   * [Component](Component)
 
 * [Resources](Resource Management)
+  * [MeshTag](Mesh Tag)
+  * [TextureTag](Texture Tag)
+  * [ShaderTag](Shader Tag)
+  * [ColliderTag](Collider Tag)
 
 * [Renderer](Render System)
   * [Camera](Camera)
