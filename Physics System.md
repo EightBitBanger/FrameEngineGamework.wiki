@@ -28,11 +28,15 @@ void PhysicsSystem::SetWorldGravity(float x, float y, float z);
 <br><br/>
 ## Objects
 
-> Rigid bodies represent physical objects in the world simulation.
+> Create a rigid body object and return a pointer.
 ```c++
 rp3d::RigidBody* PhysicsSystem::CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
-void             PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 ```
+> Destroy a rigid body.
+```c++
+void PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
+```
+
 
 <br><br/>
 ## Colliders
