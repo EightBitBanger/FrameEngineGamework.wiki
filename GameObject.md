@@ -51,7 +51,7 @@ unsigned int GetComponentCount(void);
 
 ## Physics
 
-Physics functions apply only if the game object has a rigid body component. Otherwise the functions will have no effect.
+Physics functions apply only if the game object has a rigid body component, otherwise the functions will have no effect.
 
 > Add directional force to the rigid body.
 ```c++
