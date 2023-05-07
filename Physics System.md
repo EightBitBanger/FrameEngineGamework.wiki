@@ -1,11 +1,18 @@
 ## Overview
 This framework uses <a href="https://github.com/DanielChappuis/reactphysics3d">ReactPhysics3D</a>⁭ to simulate physical interaction. The physics engine is lightly wrapped by the physics system which provides simpler functions pertaining to rigid bodies and collider objects.
 
+> The physics system can be accessed though the following singleton.
+```c++
+extern PhysicsSystem Physics;
+
+Physics.
+```
+
 
 <br><br/>
 ## Setting up the physics world
 
-> Physics engine factory singleton.
+> React physics engine`s singleton.
 ```c++
 rp3d::PhysicsCommon PhysicsSystem::common;
 ```
@@ -19,7 +26,7 @@ void PhysicsSystem::SetWorldGravity(float x, float y, float z);
 ```
 
 <br><br/>
-## Components
+## Objects
 
 > Rigid bodies represent physical objects in the world simulation.
 ```c++
