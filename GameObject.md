@@ -1,7 +1,7 @@
 ## Overview
 The game object provides a container for component objects.
 
-
+<br><br/>
 
 
 > Object name
@@ -10,8 +10,17 @@ std::string name;
 ```
 
 > State whether the object is active.
+```c++
 bool isActive;
+```
 
+> Set the position of the object.
+```c++
+void SetPosition(float x, float y, float z);
+```
+
+
+<br><br/>
 
 ## Components
 
@@ -37,13 +46,11 @@ Component* GetComponent(unsigned int index);
 unsigned int GetComponentCount(void);
 ```
 
+<br><br/>
 
-## Physics functions
+## Physics
+Physics functions apply only if the game object has a rigid body component.
 
-> Set the position of the object.
-```c++
-void SetPosition(float x, float y, float z);
-```
 > Add directional force to the rigid body.
 ```c++
 void AddForce(float x, float y, float z);
@@ -64,6 +71,9 @@ void AddCollider(ColliderTag* colliderTag, float x, float y, float z);
 void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 ```
 
+
+### Weight
+
 > Set the rigid body mass.
 ```c++
 void SetMass(float mass);
@@ -77,6 +87,14 @@ void SetLinearDamping(float damping);
 void SetAngularDamping(float damping);
 ```
 
+> Calculate the physical weight proportions by the size and offset of attached colliders.
+```c++
+void CalculatePhysics(void);
+```
+
+
+### Damping
+
 > Set the linear movement lock multiplier.
 ```c++
 void SetLinearAxisLockFactor(float x, float y, float z);
@@ -86,16 +104,15 @@ void SetLinearAxisLockFactor(float x, float y, float z);
 void SetAngularAxisLockFactor(float x, float y, float z);
 ```
 
+
+### Gravity
+
 > Set the gravity state.
 ```c++
 void EnableGravity(bool enabled);
 ```
 
-> Calculate the physical weight proportions by the size and offset of attached colliders.
-```c++
-void CalculatePhysics(void);
-```
-
+### Body type
 > Make the rigid body non movable.
 ```c++
 void SetRigidBodyStatic(void);
