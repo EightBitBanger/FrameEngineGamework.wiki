@@ -5,7 +5,7 @@ The core engine systems will handle allocation and deallocation of component obj
 
 ## Core engine systems
 * [Resources](Resource Management)
-* [Engine](Engine Management System)
+* [Engine](Engine System Manager)
   * [GameObject](GameObject)
   * [Component](Component)
 
