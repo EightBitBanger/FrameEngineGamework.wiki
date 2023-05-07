@@ -3,6 +3,7 @@ The scripting system manages and updates script objects. The script function `On
 
 > The render system can be accessed though the following singleton.
 ```c++
+// Example
 extern ScriptSystem Scripting;
 
 Scripting.
