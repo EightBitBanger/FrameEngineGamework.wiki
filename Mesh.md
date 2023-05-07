@@ -52,23 +52,6 @@ void Mesh::SetPrimitive(int primitiveType);
 
 
 <br><br/>
-## Attachments
-
-> Attach a shader object to the mesh.
-```c++
-void Shader::AttachShader(Shader* shaderPtr);
-```
-> Detach the shader object from the mesh.
-```c++
-void Shader::DetachShader(void);
-```
-> Get the attached shader object from the mesh.
-```c++
-Shader* Shader::GetAttachedShader(void);
-```
-
-
-<br><br/>
 ## Rendering the vertex buffer
 
 > Run a draw call on this vertex buffer.
@@ -79,6 +62,7 @@ void Mesh::DrawVertexArray(void);
 ```c++
 void Mesh::DrawIndexArray(void);
 ```
+
 
 <br><br/>
 ## Generating primitives
@@ -100,6 +84,7 @@ void Mesh::AddWall(float x, float y, float z, float width, float height, Color c
 ```c++
 void Mesh::AddWallSubDivided(float x, float y, float z, float width, float height, Color color, unsigned int widthSub, unsigned int heightSub);
 ```
+
 
 <br><br/>
 ## Sub meshes
