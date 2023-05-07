@@ -3,7 +3,7 @@ The render system will allocate and manage objects associated with the rendering
 
 > The render system can be accessed though the following singleton.
 ```c++
-// Example:
+// Example
 extern RenderSystem Renderer;
 
 Renderer.
