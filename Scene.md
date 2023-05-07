@@ -5,6 +5,7 @@ Scene object handle groups of entities to help abstract out complex world scenes
 <br><br/>
 ## Scene queue
 
+### Getting entities from a scene
 > Return an entity from an index location.
 ```c++
 Entity* GetEntity(unsigned int index);
@@ -14,6 +15,7 @@ Entity* GetEntity(unsigned int index);
 unsigned int GetRenderQueueSize(void);
 ```
 
+### Add/remove entities
 
 > Add an entity to this scene.
 ```c++
