@@ -7,11 +7,11 @@ The mesh tag is a resource system object containing mesh data for the render sys
 
 > Mesh resource name.
 ```c++
-std::string name;
+std::string MeshTag::name;
 ```
 
 > Mesh vertex and index data.
 ```c++
-SubMesh mesh;
+SubMesh MeshTag::mesh;
 ```
 
