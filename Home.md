@@ -6,18 +6,18 @@ The core engine systems will handle allocation and deallocation of component obj
 ## Core engine systems
 * [Resources](Resource Management)
 * [Scripting](Scripting System)
+  * [Script](Script)
 * [Renderer](Render System)
+  * [Camera](Camera)
+  * [Entity](Entity)
+  * [Mesh](Mesh)
+  * [Material](Material)
+  * [Shader](Shader)
+  * [Scene](Scene)
 * [Physics](Physics System)
 * [Input](Input System)
 
-## Objects
-* [Camera](Camera)
-* [Entity](Entity)
-* [Mesh](Mesh)
-* [Material](Material)
-* [Shader](Shader)
-* [Scene](Scene)
-* [Script](Script)
+<br><br/>
 
 ## Types
 * [Color](Color)
