@@ -3,6 +3,7 @@ The engine system manager provides the upper most engine API for creating and ma
 
 > The engine system manager can be accessed though the following singleton.
 ```c++
+// Example:
 extern EngineSystemManager Engine;
 
 Engine.
