@@ -59,12 +59,3 @@ GameObject* EngineSystemManager::CreateCameraController(float x=0, float y=0, fl
 ```c++
 Component* EngineSystemManager::CreateComponentEntityRenderer(Mesh* meshPtr, Material* materialPtr);
 ```
-
-
-<br><br/>
-## Special game objects
-
-> Create a camera controller game object and return its pointer. This game object will come with a camera and a script component.
-```c++
-GameObject* EngineSystemManager::CreateCameraController(float x=0, float y=0, float z=0);
-```
