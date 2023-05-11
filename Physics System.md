@@ -26,13 +26,13 @@ void PhysicsSystem::SetWorldGravity(float x, float y, float z);
 ```
 
 <br><br/>
-## Objects
+## Rigid body
 
-> Create a rigid body object and return a pointer.
+> Create a rigid body object and return its pointer.
 ```c++
 rp3d::RigidBody* PhysicsSystem::CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
 ```
-> Destroy a rigid body.
+> Destroy a rigid body. Note that the rigid body objects are not destroyed but are added to a free list pool.
 ```c++
 void PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 ```
