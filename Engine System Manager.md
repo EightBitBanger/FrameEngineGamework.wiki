@@ -50,7 +50,7 @@ void EngineSystemManager::DestroyComponent(Component* componentPtr);
 
 > Create a camera controller game object and return its pointer.
 >
-> Note: Game object will have a camera component and a scripting component.
+> Note that the game object will come with a camera component and a scripting component.
 ```c++
 GameObject* EngineSystemManager::CreateCameraController(float x=0, float y=0, float z=0);
 ```
