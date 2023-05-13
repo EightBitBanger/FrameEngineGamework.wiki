@@ -3,7 +3,6 @@ The engine system manager provides the upper most engine API for creating and ma
 
 > The engine system manager can be accessed though the following singleton.
 ```c++
-// Example
 extern EngineSystemManager Engine;
 
 Engine.
@@ -48,6 +47,7 @@ void EngineSystemManager::DestroyComponent(Component* componentPtr);
 <br><br/>
 ## Special game objects and components
 
+### Camera controller
 > Create a camera controller game object and return its pointer.
 >
 > Note that the game object will come with a camera component and a scripting component.
@@ -55,6 +55,7 @@ void EngineSystemManager::DestroyComponent(Component* componentPtr);
 GameObject* EngineSystemManager::CreateCameraController(float x=0, float y=0, float z=0);
 ```
 
+### Entity renderer component
 > Create an entity renderer component from a mesh and a material and return its pointer.
 ```c++
 Component* EngineSystemManager::CreateComponentEntityRenderer(Mesh* meshPtr, Material* materialPtr);
