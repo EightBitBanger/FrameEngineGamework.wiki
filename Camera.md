@@ -1,5 +1,5 @@
 ## Overview
-The camera object sets a projection angle for rendering. The camera has a transform from which you can set the projection angles manually. The projection angles can be updated to the movement of the mouse automatically by enabling mouse looking. A physics rigid body can be assigned to the camera to create a physical camera.
+The camera object sets a projection angle for rendering. The camera has a transform from which you can set the projection angles manually. The projection angles can be updated to the movement of the mouse automatically by enabling mouse looking.
 
 
 <br><br/>
