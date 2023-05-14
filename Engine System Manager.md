@@ -15,11 +15,11 @@ Engine.
 
 > Create a game object and return its pointer.
 ```c++
-GameObject* EngineSystemManager::CreateGameObject(void);
+GameObject* Engine.CreateGameObject(void);
 ```
 > Destroy a game object.
 ```c++
-void EngineSystemManager::DestroyGameObject(GameObject* gameObjectPtr);
+void Engine.DestroyGameObject(GameObject* gameObjectPtr);
 ```
 
 
@@ -36,11 +36,11 @@ COMPONENT_TYPE_CAMERA
 
 > Create a component object with initial type information and return its pointer.
 ```c++
-Component* EngineSystemManager::CreateComponent(unsigned int component_type);
+Component* Engine.CreateComponent(unsigned int component_type);
 ```
 > Destroy a component object.
 ```c++
-void EngineSystemManager::DestroyComponent(Component* componentPtr);
+void Engine.DestroyComponent(Component* componentPtr);
 ```
 
 
@@ -52,11 +52,11 @@ void EngineSystemManager::DestroyComponent(Component* componentPtr);
 >
 > Note that the game object will come with a camera component and a scripting component.
 ```c++
-GameObject* EngineSystemManager::CreateCameraController(float x=0, float y=0, float z=0);
+GameObject* Engine.CreateCameraController(float x=0, float y=0, float z=0);
 ```
 
 ### Entity renderer component
 > Create an entity renderer component from a mesh and a material and return its pointer.
 ```c++
-Component* EngineSystemManager::CreateComponentEntityRenderer(Mesh* meshPtr, Material* materialPtr);
+Component* Engine.CreateComponentEntityRenderer(Mesh* meshPtr, Material* materialPtr);
 ```
