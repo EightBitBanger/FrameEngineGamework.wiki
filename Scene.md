@@ -1,4 +1,3 @@
-## Overview
 Scene object handle groups of entities to help abstract out complex world scenes. Scenes can have entities added to and removed from them 
 
 
