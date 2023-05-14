@@ -1,5 +1,4 @@
-## Overview
-Components represent functionality that can be added to a game object to provide a behavior.
+Components represent functionality that can be added to a game object to provide a behavior. 
 
 <br><br/>
 
