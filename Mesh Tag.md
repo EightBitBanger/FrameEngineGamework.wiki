@@ -1,4 +1,3 @@
-## Overview
 The mesh tag is a resource system object containing mesh data for the render system.
 
 <br><br/>
