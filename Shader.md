@@ -1,4 +1,3 @@
-## Overview
 Shader objects manage the scripts for and the compilation/linking of shader program files.
 
 
