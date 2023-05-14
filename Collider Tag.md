@@ -1,4 +1,3 @@
-## Overview
 Collider tags contain a physics collision body shape from which colliders can be created.
 
 <br><br/>
