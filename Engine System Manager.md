@@ -1,4 +1,4 @@
-The engine system manager provides the upper most engine API for creating and managing lower level systems and objects.
+The engine system manager provides the upper most engine API for creating and managing lower level systems and objects. Object allocation and de-allocation will be handled internally through the create and destroy functions.
 
 >The engine system manager can be accessed though the following singleton.
 ```c++
