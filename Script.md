@@ -1,4 +1,3 @@
-## Overview
 Script objects provide function pointers for the user to assign custom functionality to an object. Function pointers are set to a default dummy function by default to prevent seg faults. 
 
 <br><br/>
