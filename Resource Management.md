@@ -15,15 +15,15 @@ Resources.
 
 > Load a wavefront model file and assign it a resource tag name.
 ```c++
-bool ResourceManager::LoadWaveFront(std::string path, std::string resourceName);
+bool Resources.LoadWaveFront(std::string path, std::string resourceName);
 ```
 > Load a texture image file and assign it a resource tag name.
 ```c++
-bool ResourceManager::LoadTexture(std::string path, std::string resourceName);
+bool Resources.LoadTexture(std::string path, std::string resourceName);
 ```
 > Load a GLSL shader file and assign it a resource tag name.
 ```c++
-bool ResourceManager::LoadShaderGLSL(std::string path, std::string resourceName);
+bool Resources.LoadShaderGLSL(std::string path, std::string resourceName);
 ```
 
 <br><br/>
@@ -31,19 +31,19 @@ bool ResourceManager::LoadShaderGLSL(std::string path, std::string resourceName)
 
 > Find a mesh resource by its resource tag name.
 ```c++
-MeshTag* ResourceManager::FindMeshTag(std::string resourceName);
+MeshTag* Resources.FindMeshTag(std::string resourceName);
 ```
 > Find a texture resource by its resource tag name.
 ```c++
-TextureTag* ResourceManager::FindTextureTag(std::string resourceName);
+TextureTag* Resources.FindTextureTag(std::string resourceName);
 ```
 > Find a shader resource by its resource tag name.
 ```c++
-ShaderTag* ResourceManager::FindShaderTag(std::string resourceName);
+ShaderTag* Resources.FindShaderTag(std::string resourceName);
 ```
 > Find a resource by its resource tag name.
 ```c++
-ColliderTag* ResourceManager::FindColliderTag(std::string resourceName);
+ColliderTag* Resources.FindColliderTag(std::string resourceName);
 ```
 
 <br><br/>
@@ -51,19 +51,19 @@ ColliderTag* ResourceManager::FindColliderTag(std::string resourceName);
 
 > Destroy and deallocate a mesh model resource by its resource tag name.
 ```c++
-bool ResourceManager::UnloadMeshTag(std::string resourceName);
+bool Resources.UnloadMeshTag(std::string resourceName);
 ```
 > Destroy and deallocate a texture image resource by its resource tag name.
 ```c++
-bool ResourceManager::UnloadTextureTag(std::string resourceName);
+bool Resources.UnloadTextureTag(std::string resourceName);
 ```
 > Destroy and deallocate a shader program resource by its resource tag name.
 ```c++
-bool ResourceManager::UnloadShaderTag(std::string resourceName);
+bool Resources.UnloadShaderTag(std::string resourceName);
 ```
-> Purge all assets loaded in the resource system.
+> Purge all assets loaded in the resource system. Note this may crash if objects are using loaded assets.
 ```c++
-void ResourceManager::DestroyAssets(void);
+void Resources.DestroyAssets(void);
 ```
 
 <br><br/>
@@ -71,19 +71,19 @@ void ResourceManager::DestroyAssets(void);
 
 > Create a render mesh object from a mesh resource tag.
 ```c++
-Mesh* ResourceManager::CreateMeshFromTag(std::string resourceName);
+Mesh* Resources.CreateMeshFromTag(std::string resourceName);
 ```
 > Create a material object from a texture image resource tag.
 ```c++
-Material* ResourceManager::CreateMaterialFromTag(std::string resourceName);
+Material* Resources.CreateMaterialFromTag(std::string resourceName);
 ```
 > Create a shader object from a GLSL shader resource tag.
 ```c++
-Shader* ResourceManager::CreateShaderFromTag(std::string resourceName);
+Shader* Resources.CreateShaderFromTag(std::string resourceName);
 ```
 > Get a physics collision shape from a collider resource tag.
 ```c++
-rp3d::BoxShape* ResourceManager::GetColliderFromTag(std::string resourceName);
+rp3d::BoxShape* Resources.GetColliderFromTag(std::string resourceName);
 ```
 
 <br><br/>
@@ -91,13 +91,13 @@ rp3d::BoxShape* ResourceManager::GetColliderFromTag(std::string resourceName);
 
 > Load a ".scene" file. Scene files construct scenes on load from definition and location files.
 ```c++
-bool ResourceManager::LoadScene(std::string path);
+bool Resources.LoadScene(std::string path);
 ```
 > Definition files initiate and define resources for use within the engine.
 ```c++
-bool ResourceManager::LoadDefinitions(std::string path);
+bool Resources.LoadDefinitions(std::string path);
 ```
 > Locations files place and structure objects within the scene.
 ```c++
-bool ResourceManager::LoadLocations(std::string path);
+bool Resources.LoadLocations(std::string path);
 ```
