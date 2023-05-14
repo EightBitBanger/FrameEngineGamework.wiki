@@ -1,6 +1,6 @@
 ## Introduction
 This wiki⁭ will provide a reference to classes, functions and types used in the framework. 
-The core engine systems will handle allocation and deallocation of component objects. Note that objects must only be created by its associated system, for example NEW and DELETE should never be used to create or destroy component objects.
+The core engine systems will handle allocation and deallocation of component objects.
 
 
 ## Core engine systems
