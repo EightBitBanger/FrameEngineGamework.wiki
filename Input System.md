@@ -1,21 +1,29 @@
 ## Overview
 The input system provides the application with user input from human input devices. Keyboard keys can be queried, as well as mouse input.
 
+> The resource manager can be accessed though the following singleton.
+
+```c++
+extern InputSystem Input;
+
+Input.
+```
+
 
 <br><br/>
 ## Check keyboard input
 
 > Check if a key is currently pressed.
 ```c++
-bool InputSystem::CheckKeyPressed(int keyid);
+bool Input.CheckKeyPressed(int keyid);
 ```
 > Check if a key is currently released.
 ```c++
-bool InputSystem::CheckKeyReleased(int keyid);
+bool Input.CheckKeyReleased(int keyid);
 ```
 > Check if a key is currently being held down.
 ```c++
-bool InputSystem::CheckKeyCurrent(int keyid);
+bool Input.CheckKeyCurrent(int keyid);
 ```
 
 
@@ -24,19 +32,19 @@ bool InputSystem::CheckKeyCurrent(int keyid);
 
 > Check if the left mouse button is pressed.
 ```c++
-bool InputSystem::CheckMouseLeftPressed(void);
+bool Input.CheckMouseLeftPressed(void);
 ```
 > Check if the right mouse button is pressed.
 ```c++
-bool InputSystem::CheckMouseRightPressed(void);
+bool Input.CheckMouseRightPressed(void);
 ```
 > Check if the left mouse button is release.
 ```c++
-bool InputSystem::CheckMouseLeftReleased(void);
+bool Input.CheckMouseLeftReleased(void);
 ```
 > Check if the right mouse button is release.
 ```c++
-bool InputSystem::CheckMouseRightReleased(void);
+bool Input.CheckMouseRightReleased(void);
 ```
 
 
@@ -45,19 +53,19 @@ bool InputSystem::CheckMouseRightReleased(void);
 
 > Clear the key state of the key index ID.
 ```c++
-void InputSystem::ClearKey(int keyid);
+void Input.ClearKey(int keyid);
 ```
 > Clear the pressed key state of the key index ID.
 ```c++
-void InputSystem::ClearKeyPressed(int keyid);
+void Input.ClearKeyPressed(int keyid);
 ```
 > Clear the released key state of the key index ID.
 ```c++
-void InputSystem::ClearKeyReleased(int keyid);
+void Input.ClearKeyReleased(int keyid);
 ```
 > Clear the current key state of the key index ID.
 ```c++
-void InputSystem::ClearKeyCurrent(int keyid);
+void Input.ClearKeyCurrent(int keyid);
 ```
 
 
@@ -66,11 +74,11 @@ void InputSystem::ClearKeyCurrent(int keyid);
 
 > Clear the state of the left mouse button.
 ```c++
-void InputSystem::ClearMouseLeft(void);
+void Input.ClearMouseLeft(void);
 ```
 > Clear the state of the right mouse button.
 ```c++
-void InputSystem::ClearMouseRight(void);
+void Input.ClearMouseRight(void);
 ```
 
 
@@ -80,11 +88,11 @@ void InputSystem::ClearMouseRight(void);
 
 > Set a pressed key state on the key ID index.
 ```c++
-void InputSystem::SetKeyPressed(int keyid);
+void Input.SetKeyPressed(int keyid);
 ```
 > Set a released key state on the key ID index.
 ```c++
-void InputSystem::SetKeyReleased(int keyid);
+void Input.SetKeyReleased(int keyid);
 ```
 
 
@@ -96,19 +104,19 @@ void InputSystem::SetKeyReleased(int keyid);
 
 > Set the left mouse button to a pressed state.
 ```c++
-void InputSystem::SetMouseLeftPressed(bool State);
+void Input.SetMouseLeftPressed(bool State);
 ```
 > Set the right mouse button to a pressed state.
 ```c++
-void InputSystem::SetMouseRightPressed(bool State);
+void Input.SetMouseRightPressed(bool State);
 ```
 > Set the left mouse button to a release state.
 ```c++
-void InputSystem::SetMouseLeftReleased(bool State);
+void Input.SetMouseLeftReleased(bool State);
 ```
 > Set the right mouse button to a release state.
 ```c++
-void InputSystem::SetMouseRightReleased(bool State);
+void Input.SetMouseRightReleased(bool State);
 ```
 
 
@@ -117,17 +125,17 @@ void InputSystem::SetMouseRightReleased(bool State);
 
 > Clear all key states.
 ```c++
-void InputSystem::ClearKeys(void);
+void Input.ClearKeys(void);
 ```
 > Clear pressed key states.
 ```c++
-void InputSystem::ClearKeysPressed(void);
+void Input.ClearKeysPressed(void);
 ```
 > Clear released key states.
 ```c++
-void InputSystem::ClearKeysReleased(void);
+void Input.ClearKeysReleased(void);
 ```
 > Clear current key states.
 ```c++
-void InputSystem::ClearKeysCurrent(void);
+void Input.ClearKeysCurrent(void);
 ```
