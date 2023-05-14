@@ -17,10 +17,10 @@ Scripting.
 
 > Create a script object and return its pointer.
 ```c++
-Script* ScriptSystem::CreateScript(void);
+Script* Scripting.CreateScript(void);
 ```
 > Destroy a script object.
 ```c++
-bool ScriptSystem::DestroyScript(Script* scriptPtr);
+bool Scripting.DestroyScript(Script* scriptPtr);
 ```
 
