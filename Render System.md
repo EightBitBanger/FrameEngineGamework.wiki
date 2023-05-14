@@ -14,16 +14,16 @@ Renderer.
 
 > Set the target render context window to which the renderer will draw.
 ```c++
-GLenum RenderSystem::SetRenderTarget(HWND wHndl);
+GLenum Renderer.SetRenderTarget(HWND wHndl);
 ```
 > Free the target render context.
 ```c++
-void RenderSystem::ReleaseRenderTarget(void);
+void Renderer.ReleaseRenderTarget(void);
 ```
 
 > Set the render area within the display.
 ```c++
-void RenderSystem::SetViewport(unsigned int x, unsigned int y, unsigned int w, unsigned int h);
+void Renderer.SetViewport(unsigned int x, unsigned int y, unsigned int w, unsigned int h);
 ```
 
 
@@ -32,44 +32,44 @@ void RenderSystem::SetViewport(unsigned int x, unsigned int y, unsigned int w, u
 
 > Entity objects provide a transformation for attached render objects.
 ```c++
-Entity* RenderSystem::CreateEntity(void);
-bool    RenderSystem::DestroyEntity(Entity* entityPtr);
+Entity* Renderer.CreateEntity(void);
+bool    Renderer.DestroyEntity(Entity* entityPtr);
 ```
 
 > Mesh objects contain vertex buffer and sub mesh data.
 ```c++
-Mesh* RenderSystem::CreateMesh(void);
-bool  RenderSystem::DestroyMesh(Mesh* meshPtr);
+Mesh* Renderer.CreateMesh(void);
+bool  Renderer.DestroyMesh(Mesh* meshPtr);
 ```
 
 > Shader objects handle vertex and fragment scripts and shader program compilation.
 ```c++
-Shader* RenderSystem::CreateShader(void);
-bool    RenderSystem::DestroyShader(Shader* shaderPtr);
+Shader* Renderer.CreateShader(void);
+bool    Renderer.DestroyShader(Shader* shaderPtr);
 ```
 
 > Camera object provide a projection angle and view for rendering. Note the camera must be assigned to the render system`s "cameraMain" pointer.
 ```c++
-Camera* RenderSystem::CreateCamera(void);
-bool    RenderSystem::DestroyCamera(Camera* cameraPtr);
+Camera* Renderer.CreateCamera(void);
+bool    Renderer.DestroyCamera(Camera* cameraPtr);
 ```
 
 > Materials contain texture and color data for mesh rendering.
 ```c++
-Material* RenderSystem::CreateMaterial(void);
-bool      RenderSystem::DestroyMaterial(Material* materialPtr);
+Material* Renderer.CreateMaterial(void);
+bool      Renderer.DestroyMaterial(Material* materialPtr);
 ```
 
 > Sky objects provide a background for rendering. Note the object must be assigned to the render system`s "skyMain" pointer.
 ```c++
-Sky* RenderSystem::CreateSky(void);
-bool RenderSystem::DestroySky(Sky* skyPtr);
+Sky* Renderer.CreateSky(void);
+bool Renderer.DestroySky(Sky* skyPtr);
 ```
 
 > Script objects are function pointers to a "Create" and "Run" functions provided by the user.
 ```c++
-Script* RenderSystem::CreateScript(void);
-bool    RenderSystem::DestroyScript(Script* scriptPtr);
+Script* Renderer.CreateScript(void);
+bool    Renderer.DestroyScript(Script* scriptPtr);
 ```
 
 
@@ -79,21 +79,21 @@ bool    RenderSystem::DestroyScript(Script* scriptPtr);
 
 > Create a scene object and return its pointer.
 ```c++
-Scene* RenderSystem::CreateScene(void);
-bool   RenderSystem::DestroyScene(Scene* scenePtr);
+Scene* Renderer.CreateScene(void);
+bool   Renderer.DestroyScene(Scene* scenePtr);
 ```
 > The render queue is a list of scenes that the renderer will draw to the render context.
 ```c++
-void RenderSystem::AddToRenderQueue(Scene* scene);
-bool RenderSystem::RemoveFromRenderQueue(Scene* scene);
+void Renderer.AddToRenderQueue(Scene* scene);
+bool Renderer.RemoveFromRenderQueue(Scene* scene);
 ```
 > Return the number of scene objects in the render queue.
 ```c++
-unsigned int RenderSystem::GetRenderQueueSize(void);
+unsigned int Renderer.GetRenderQueueSize(void);
 ```
 > Return a scene object from the render queue at the position in the index. 
 ```c++
-Scene*       RenderSystem::GetRenderQueueScene(unsigned int index);
+Scene* Renderer.GetRenderQueueScene(unsigned int index);
 ```
 
 
@@ -103,11 +103,11 @@ Scene*       RenderSystem::GetRenderQueueScene(unsigned int index);
 
 > Pointer to the current sky object used during rendering.
 ```c++
-Sky* RenderSystem::skyMain;
+Sky* Renderer.skyMain;
 ```
 > Pointer to the current camera object used during rendering.
 ```c++
-Camera* RenderSystem::cameraMain;
+Camera* Renderer.cameraMain;
 ```
 
 
@@ -117,11 +117,11 @@ Camera* RenderSystem::cameraMain;
 
 > Pointer to a default material object.
 ```c++
-Material* RenderSystem::defaultMaterial;
+Material* Renderer.defaultMaterial;
 ```
 > Pointer to a default GLSL shader object.
 ```c++
-Shader* RenderSystem::defaultShader;
+Shader* Renderer.defaultShader;
 ```
 
 
@@ -130,7 +130,7 @@ Shader* RenderSystem::defaultShader;
 
 > Draw the current frame as it stands in the scene.
 ```c++
-void RenderSystem::RenderFrame(float deltaTime);
+void Renderer.RenderFrame(float deltaTime);
 ```
 
 <br><br/>
@@ -138,5 +138,5 @@ void RenderSystem::RenderFrame(float deltaTime);
 
 > Return a list of any and all openGL error codes.
 ```c++
-std::vector<std::string> RenderSystem::GetGLErrorCodes(std::string errorLocationString);
+std::vector<std::string> Renderer.GetGLErrorCodes(std::string errorLocationString);
 ```
