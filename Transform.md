@@ -1,4 +1,3 @@
-## Overview
 Transforms give you the ability to structure scene objects within a scene. Transforms can have a pointer to a parent transform to stack transforms. Note that in the case where an object has a rigid body object attached, the renderer will update the transform to match the rigid body`s transform not the other way around.
 
 <br><br/>
