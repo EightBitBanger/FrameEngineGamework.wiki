@@ -1,6 +1,6 @@
 ## Introduction
 This wiki⁭ will provide a reference to classes, functions and types used in the framework. 
-The core engine systems will handle allocation and deallocation of component objects.
+The core engine systems will handle allocation and deallocation of objects.
 
 
 ## Core engine systems
