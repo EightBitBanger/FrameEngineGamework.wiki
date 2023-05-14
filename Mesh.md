@@ -1,4 +1,3 @@
-## Overview
 The mesh object abstracts out the complexities of sub meshes and vertex buffers. This complexity is simplified down to a few functions. The mesh object can have an attached shader to draw the associated vertex buffer.
 
 
