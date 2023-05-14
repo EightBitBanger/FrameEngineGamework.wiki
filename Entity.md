@@ -1,4 +1,3 @@
-## Overview
 The entity object transforms any attached render components.
 
 
