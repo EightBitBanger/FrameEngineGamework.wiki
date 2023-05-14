@@ -1,5 +1,4 @@
-## Overview
-Color types handles color value assignment, as well as color mixing.
+The color type handles color values, as well as color mixing.
 
 <br><br/>
 ## Color values
