@@ -14,15 +14,15 @@ Physics.
 
 > React physics engine`s singleton.
 ```c++
-rp3d::PhysicsCommon PhysicsSystem::common;
+rp3d::PhysicsCommon Physics.common;
 ```
 > Pointer to the main physics world simulation.
 ```c++
-rp3d::PhysicsWorld* PhysicsSystem::world;
+rp3d::PhysicsWorld* Physics.world;
 ```
 > Set the gravity for the world simulation.
 ```c++
-void PhysicsSystem::SetWorldGravity(float x, float y, float z);
+void Physics.SetWorldGravity(float x, float y, float z);
 ```
 
 <br><br/>
@@ -30,11 +30,11 @@ void PhysicsSystem::SetWorldGravity(float x, float y, float z);
 
 > Create a rigid body object and return its pointer.
 ```c++
-rp3d::RigidBody* PhysicsSystem::CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
+rp3d::RigidBody* Physics.CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
 ```
 > Destroy a rigid body. Note that the rigid body objects are not destroyed but are added to a free list pool.
 ```c++
-void PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
+void Physics.DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 ```
 
 
@@ -43,13 +43,13 @@ void PhysicsSystem::DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 
 > Create a box collider scaled by xscale, yscale, zscale.
 ```c++
-rp3d::BoxShape* PhysicsSystem::CreateColliderBox(float xscale, float yscale, float zscale);
+rp3d::BoxShape* Physics.CreateColliderBox(float xscale, float yscale, float zscale);
 ```
 > Create a sphere collider scaled by radius.
 ```c++
-rp3d::SphereShape* PhysicsSystem::CreateColliderSphere(float radius);
+rp3d::SphereShape* Physics.CreateColliderSphere(float radius);
 ```
 > Create a capsule collider scaled by radius and height.
 ```c++
-rp3d::CapsuleShape* PhysicsSystem::CreateColliderCapsule(float radius, float height);
+rp3d::CapsuleShape* Physics.CreateColliderCapsule(float radius, float height);
 ```
