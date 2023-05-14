@@ -1,4 +1,3 @@
-## Overview
 Material objects provide texture and color information to the render pipeline for the final draw. 
 
 
