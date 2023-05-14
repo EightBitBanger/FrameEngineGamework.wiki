@@ -1,4 +1,3 @@
-## Overview
 Texture tags contain pixel data from a texture image file.
 
 <br><br/>
