@@ -1,5 +1,5 @@
 ## Overview
-The entity object transforms any attached render components. A rigid body object can be attached to the entity to give it physical movement.
+The entity object transforms any attached render components.
 
 
 <br><br/>
