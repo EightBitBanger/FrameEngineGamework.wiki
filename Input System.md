@@ -1,5 +1,6 @@
-## Overview
 The input system provides the application with user input from human input devices. Keyboard keys can be queried, as well as mouse input.
+
+<br><br/>
 
 > The resource manager can be accessed though the following singleton.
 
