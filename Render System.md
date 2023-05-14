@@ -1,5 +1,6 @@
-## Overview
 The render system will allocate and manage objects associated with the rendering pipeline. Objects including meshes, materials, cameras and many others provide the user with complete control over the render state.
+
+<br><br/>
 
 > The render system can be accessed though the following singleton.
 ```c++
