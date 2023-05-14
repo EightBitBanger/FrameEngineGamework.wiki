@@ -1,5 +1,4 @@
-## Overview
-The game object provides a container for component objects.
+The game object provides a container for component objects to add functionality.
 
 <br><br/>
 
