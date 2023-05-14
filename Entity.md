@@ -4,7 +4,7 @@ The entity object transforms any attached render components.
 <br><br/>
 
 ## Transform
-> An entity can be transformed through the entitie`s transform type.
+> An entity can be transformed through the entity`s transform type.
 ```c++
 Transform Entity::transform;
 ```
