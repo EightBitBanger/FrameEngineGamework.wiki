@@ -65,6 +65,7 @@ void Mesh::DrawIndexArray(void);
 
 <br><br/>
 ## Generating primitives
+Note that after generating primitives you must flush the buffer data to the GPU by calling `UpdateMesh()` otherwise you will not see anything rendering on screen.
 
 > Add a plain sub mesh to the vertex buffer.
 ```c++
