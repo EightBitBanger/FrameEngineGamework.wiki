@@ -1,4 +1,4 @@
-The mesh object abstracts out the complexities of sub meshes and vertex buffers. This complexity is simplified down to a few functions. The mesh object can have an attached shader to draw the associated vertex buffer.
+The mesh object abstracts out the complexities of dealing with sub meshes and vertex buffers. Complex tasks like generating mesh primitives are simplified down to a few functions, for example: `AddPlain()` will generate a plain mesh in the mesh object. When your finished generating mesh primitives don't forget to flush the mesh buffer to the GPU with the function `UpdateMesh()`.
 
 
 <br><br/>
