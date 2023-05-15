@@ -91,11 +91,11 @@ void Mesh::AddWallSubDivided(float x, float y, float z, float width, float heigh
 
 > Add a sub mesh into this vertex buffer.
 ```c++
-bool Mesh::AddSubMesh(float x, float y, float z, SubMesh& mesh);
+bool Mesh::AddSubMesh(float x, float y, float z, SubMesh& mesh, bool doUploadToGpu);
 ```
 > Add a vertex buffer directly into this vertex buffer.
 ```c++
-bool Mesh::AddSubMesh(float x, float y, float z, std::vector<Vertex>& vrtxBuffer, std::vector<Index>& indxBuffer);
+bool Mesh::AddSubMesh(float x, float y, float z, std::vector<Vertex>& vrtxBuffer, std::vector<Index>& indxBuffer, bool doUploadToGpu);
 ```
 > Remove a sub mesh from this vertex buffer.
 ```c++
