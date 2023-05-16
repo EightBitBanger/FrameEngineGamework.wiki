@@ -19,12 +19,12 @@ void* GetComponent(void);
 
 > Return the component type.
 ```c++
-componentENUM GetType(void);
+ComponentType GetType(void);
 ```
 
 ### Set the component type
 
 > Set the component type and reference object.
 ```c++
-void SetComponent(componentENUM type, void* object);
+void SetComponent(ComponentType type, void* object);
 ```
