@@ -34,7 +34,7 @@ bool RemoveComponent(Component* component);
 ```
 > Find a component by its type.
 ```c++
-Component* FindComponent(unsigned int component_type);
+Component* FindComponent(ComponentType type);
 ```
 
 > Get a component by its index position.
