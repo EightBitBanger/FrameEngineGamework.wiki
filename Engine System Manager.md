@@ -1,4 +1,4 @@
-The engine system manager provides the upper most engine API for managing lower level systems and objects. Object allocation and de-allocation will be handled internally through the create and destroy functions.
+The engine system manager provides the upper most engine API for managing lower level systems and objects. Object allocation and de-allocation will be handled internally through any function whose name starts with Create / Destroy.
 
 >The engine system manager can be accessed though the following singleton.
 ```c++
@@ -33,7 +33,7 @@ ComponentType::Script
 ComponentType::Camera
 ```
 
-> Create a component object with initial type information and return its pointer.
+> Create a component object of the type specified and return its pointer.
 ```c++
 Component* Engine.CreateComponent(ComponentType type);
 ```
