@@ -82,9 +82,9 @@ Material* Resources.CreateMaterialFromTag(std::string resourceName);
 ```c++
 Shader* Resources.CreateShaderFromTag(std::string resourceName);
 ```
-> Get a physics collision shape from a collider resource tag.
+> Create a physics collision shape from a collider resource tag.
 ```c++
-rp3d::BoxShape* Resources.GetColliderFromTag(std::string resourceName);
+rp3d::BoxShape* Resources.CreateColliderFromTag(std::string resourceName);
 ```
 
 <br><br/>
