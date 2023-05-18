@@ -114,12 +114,12 @@ void EnableGravity(bool enabled);
 ```
 
 ### Body type
-> Make the rigid body non movable.
+> Make the rigid body statically non movable.
 ```c++
-void SetRigidBodyStatic(void);
+void SetStatic(void);
 ```
 > Make the rigid body dynamically movable.
 ```c++
-void SetRigidBodyDynamic(void);
+void SetDynamic(void);
 ```
 
