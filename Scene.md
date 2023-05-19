@@ -1,26 +1,43 @@
-Scene object handle groups of entities to help abstract out complex world scenes. Scenes can have entities added to and removed from them 
+Scene object handle groups of entities to help abstract out complex world scenes. Scenes can have entities and lights attached to them.
 
 
 <br><br/>
-## Scene queue
 
-### Getting entities from a scene
-> Return an entity from an index location.
-```c++
-Entity* GetEntity(unsigned int index);
-```
-> Return the number of entities in this scene.
-```c++
-unsigned int GetRenderQueueSize(void);
-```
-
-### Add/remove entities
+### Entities
 
 > Add an entity to this scene.
 ```c++
-void AddToSceneRoot(Entity* entity);
+void AddEntityToSceneRoot(Entity* entity);
 ```
 > Remove an entity from this scene.
 ```c++
-bool RemoveFromSceneRoot(Entity* entity);
+bool RemoveEntityFromSceneRoot(Entity* entity);
+```
+> Return the number of entities in this scene.
+```c++
+unsigned int GetEntityQueueSize(void);
+```
+> Return an entity from an index location in the entity list.
+```c++
+Entity* GetEntity(unsigned int index);
+```
+
+
+### Lights
+
+> Add a light to this scene.
+```c++
+void AddLightToSceneRoot(Light* light);
+```
+> Remove a light from this scene.
+```c++
+bool RemoveLightFromSceneRoot(Light* light);
+```
+> Return the number of lights in this scene.
+```c++
+unsigned int GetLightQueueSize(void);
+```
+> Return a light from an index location in the light list.
+```c++
+Light* GetLight(unsigned int index);
 ```
