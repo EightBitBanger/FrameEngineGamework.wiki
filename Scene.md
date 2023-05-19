@@ -1,4 +1,4 @@
-Scene object handle groups of entities to help abstract out complex world scenes. Scenes can have entities and lights attached to them.
+Scene object handle groups of entities and lights to help separate out complex world scenes.
 
 
 <br><br/>
