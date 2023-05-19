@@ -85,8 +85,8 @@ bool   Renderer.DestroyScene(Scene* scenePtr);
 ```
 > The render queue is a list of scenes that the renderer will draw to the render context.
 ```c++
-void Renderer.AddToRenderQueue(Scene* scene);
-bool Renderer.RemoveFromRenderQueue(Scene* scene);
+void Renderer.AddSceneToRenderQueue(Scene* scene);
+bool Renderer.RemoveSceneFromRenderQueue(Scene* scene);
 ```
 > Return the number of scene objects in the render queue.
 ```c++
