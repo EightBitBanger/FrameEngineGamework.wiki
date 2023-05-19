@@ -31,6 +31,7 @@ ComponentType::Renderer
 ComponentType::RigidBody
 ComponentType::Script
 ComponentType::Camera
+ComponentType::Light
 ```
 
 > Create a component object of the type specified and return its pointer.
