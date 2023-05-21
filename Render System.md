@@ -1,4 +1,4 @@
-The render system will allocate and manage objects associated with the rendering pipeline. Objects including meshes, materials, cameras and many others provide the user with complete control over the render state.
+The render system will allocate and manage objects associated with the rendering pipeline. Objects including meshes, materials, cameras and many others provide the user with complete control over the render scene.
 
 <br><br/>
 
@@ -67,6 +67,12 @@ Sky* Renderer.CreateSky(void);
 bool Renderer.DestroySky(Sky* skyPtr);
 ```
 
+> Light objects provide a point of light in a scene.
+```c++
+Light* Renderer.CreateLight(void);
+bool   Renderer.DestroyLight(Light* lightPtr);
+```
+
 > Script objects are function pointers to a "Create" and "Run" functions provided by the user.
 ```c++
 Script* Renderer.CreateScript(void);
@@ -129,7 +135,7 @@ Shader* Renderer.defaultShader;
 <br><br/>
 ## Drawing a frame
 
-> Draw the current frame as it stands in the scene.
+> Draw the current frame as it stands in the scene. This is called internally and generally should not be called from the application layer.
 ```c++
 void Renderer.RenderFrame(float deltaTime);
 ```
