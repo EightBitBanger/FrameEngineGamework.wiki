@@ -16,15 +16,15 @@ Color Light::color;
 ```
 
 ### Attenuation
-> The amount of light produced can be set directly by setting the intensity value.
+> The amount of light produced can be set directly by setting the intensity value. The default intensity is 100.
 ```c++
 float Light::intensity;
 ```
-> The maximum range to which the light will stop rendering to surfaces.
+> The maximum range to which the light will stop rendering to surfaces. The default range is 300.
 ```c++
 float Light::range;
 ```
-> The attenuation drop off value is calculated against the intensity to reduce light over distance.
+> The attenuation drop off value is calculated against the intensity to reduce light over distance. The default attenuation is 0.008.
 ```c++
 float Light::attenuation;
 ```
