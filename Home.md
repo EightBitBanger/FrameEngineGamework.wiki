@@ -21,6 +21,7 @@ This wiki⁭ will provide a reference to classes, functions and types used in th
   * [Material](Material)
   * [Shader](Shader)
   * [Scene](Scene)
+  * [Light](Light)
 
 * [Scripting](Scripting System)
   * [Script](Script)
