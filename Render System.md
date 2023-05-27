@@ -49,7 +49,9 @@ Shader* Renderer.CreateShader(void);
 bool    Renderer.DestroyShader(Shader* shaderPtr);
 ```
 
-> Camera object provide a projection angle and view for rendering. Note the camera must be assigned to the render system`s "cameraMain" pointer.
+> Camera object provide a projection angle and view for rendering.
+
+> Note the camera must be assigned to the render system`s "cameraMain" pointer.
 ```c++
 Camera* Renderer.CreateCamera(void);
 bool    Renderer.DestroyCamera(Camera* cameraPtr);
@@ -61,7 +63,9 @@ Material* Renderer.CreateMaterial(void);
 bool      Renderer.DestroyMaterial(Material* materialPtr);
 ```
 
-> Sky objects provide a background for rendering. Note the object must be assigned to the render system`s "skyMain" pointer.
+> Sky objects provide a background for rendering.
+
+> Note the object must be assigned to the render system`s "skyMain" pointer.
 ```c++
 Sky* Renderer.CreateSky(void);
 bool Renderer.DestroySky(Sky* skyPtr);
@@ -84,6 +88,8 @@ Scene* Renderer.CreateScene(void);
 bool   Renderer.DestroyScene(Scene* scenePtr);
 ```
 > The render queue is a list of scenes that the renderer will draw to the render context.
+
+> Scenes must be added to the render queue in order to be rendered.
 ```c++
 void Renderer.AddSceneToRenderQueue(Scene* scene);
 bool Renderer.RemoveSceneFromRenderQueue(Scene* scene);
