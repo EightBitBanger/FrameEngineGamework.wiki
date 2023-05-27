@@ -6,7 +6,7 @@ The camera object sets a projection angle for rendering. The camera has a transf
 ## Transform
 > A camera can be transformed through the camera`s transform type.
 ```c++
-Transform Camera::transform;
+Transform Camera.transform;
 ```
 
 
@@ -16,15 +16,15 @@ Transform Camera::transform;
 
 > Enable/disable mouse look.
 ```c++
-void Camera::EnableMouseLook(void);
-void Camera::DisableMouseLook(void);
+void Camera.EnableMouseLook(void);
+void Camera.DisableMouseLook(void);
 ```
 > Update the mouse look state by the deltaTime. The mouse will reset to screen positions mouseResetX and mouseResetY.
 ```c++
-void Camera::MouseLook(float deltaTime, int mouseResetX, int mouseResetY);
+void Camera.MouseLook(float deltaTime, int mouseResetX, int mouseResetY);
 ```
 > Set the position that the mouse will reset to when calling mouse look update.
 ```c++
-void Camera::SetMouseCenter(int mouseResetX, int mouseResetY);
+void Camera.SetMouseCenter(int mouseResetX, int mouseResetY);
 ```
 
