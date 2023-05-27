@@ -73,12 +73,6 @@ Light* Renderer.CreateLight(void);
 bool   Renderer.DestroyLight(Light* lightPtr);
 ```
 
-> Script objects are function pointers to a "Create" and "Run" functions provided by the user.
-```c++
-Script* Renderer.CreateScript(void);
-bool    Renderer.DestroyScript(Script* scriptPtr);
-```
-
 
 
 <br><br/>
