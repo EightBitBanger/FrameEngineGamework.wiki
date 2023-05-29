@@ -63,14 +63,6 @@ Material* Renderer.CreateMaterial(void);
 bool      Renderer.DestroyMaterial(Material* materialPtr);
 ```
 
-> Sky objects provide a background for rendering.
-
-> Note the object must be assigned to the render system`s "skyMain" pointer.
-```c++
-Sky* Renderer.CreateSky(void);
-bool Renderer.DestroySky(Sky* skyPtr);
-```
-
 > Light objects provide a point of light in a scene.
 ```c++
 Light* Renderer.CreateLight(void);
