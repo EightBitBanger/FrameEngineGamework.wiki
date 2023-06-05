@@ -60,3 +60,9 @@ GameObject* Engine.CreateCameraController(float x=0, float y=0, float z=0);
 ```c++
 Component* Engine.CreateComponentEntityRenderer(Mesh* meshPtr, Material* materialPtr);
 ```
+
+### Light component
+> Create a light component at the given position and return its pointer.
+```c++
+Component* Engine.CreateComponentLight(glm::vec3 position);
+```
