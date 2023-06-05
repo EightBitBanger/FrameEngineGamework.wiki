@@ -52,7 +52,7 @@ void Engine.DestroyComponent(Component* componentPtr);
 >
 > Note that the game object will come with a camera component and a scripting component.
 ```c++
-GameObject* Engine.CreateCameraController(float x=0, float y=0, float z=0);
+GameObject* Engine.CreateCameraController(glm::vec3 position);
 ```
 
 ### Entity renderer component
