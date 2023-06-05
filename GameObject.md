@@ -14,7 +14,7 @@ std::string name;
 bool isActive;
 ```
 
-> Set the position of the object.
+> Set the position of the object. Calling this function will also update the position of any attached component objects.
 ```c++
 void SetPosition(float x, float y, float z);
 ```
