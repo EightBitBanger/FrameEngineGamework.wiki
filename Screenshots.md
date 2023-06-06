@@ -5,6 +5,9 @@ This is a list of screen shots documenting the development of this project.
 ### Ominous skull objects
 <img src="https://github.com/RetroBytes32/GameEngineFramework/blob/main/demo/skulls.jpg"  width="800" height="600">
 
+### Single skull on ground
+<img src="https://github.com/RetroBytes32/GameEngineFramework/blob/main/demo/skull.jpg"  width="800" height="600">
+
 ### Light objects spread out
 <img src="https://github.com/RetroBytes32/GameEngineFramework/blob/main/demo/vertex_lighting_demo_2.jpg"  width="800" height="600">
 
