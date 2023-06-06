@@ -27,25 +27,6 @@ bool Resources.LoadTexture(std::string path, std::string resourceName);
 bool Resources.LoadShaderGLSL(std::string path, std::string resourceName);
 ```
 
-<br><br/>
-## Find a resource by name.
-
-> Find a mesh resource by its resource tag name.
-```c++
-MeshTag* Resources.FindMeshTag(std::string resourceName);
-```
-> Find a texture resource by its resource tag name.
-```c++
-TextureTag* Resources.FindTextureTag(std::string resourceName);
-```
-> Find a shader resource by its resource tag name.
-```c++
-ShaderTag* Resources.FindShaderTag(std::string resourceName);
-```
-> Find a resource by its resource tag name.
-```c++
-ColliderTag* Resources.FindColliderTag(std::string resourceName);
-```
 
 <br><br/>
 ## Free a loaded resource.
@@ -67,6 +48,28 @@ bool Resources.UnloadShaderTag(std::string resourceName);
 void Resources.DestroyAssets(void);
 ```
 
+
+<br><br/>
+## Find a resource by name.
+
+> Find a mesh resource by its resource tag name.
+```c++
+MeshTag* Resources.FindMeshTag(std::string resourceName);
+```
+> Find a texture resource by its resource tag name.
+```c++
+TextureTag* Resources.FindTextureTag(std::string resourceName);
+```
+> Find a shader resource by its resource tag name.
+```c++
+ShaderTag* Resources.FindShaderTag(std::string resourceName);
+```
+> Find a resource by its resource tag name.
+```c++
+ColliderTag* Resources.FindColliderTag(std::string resourceName);
+```
+
+
 <br><br/>
 ## Create an object from a loaded resource.
 
@@ -85,20 +88,4 @@ Shader* Resources.CreateShaderFromTag(std::string resourceName);
 > Create a physics collision shape from a collider resource tag.
 ```c++
 rp3d::BoxShape* Resources.CreateColliderFromTag(std::string resourceName);
-```
-
-<br><br/>
-## Load a scene from a ".scene" file.
-
-> Load a ".scene" file. Scene files construct scenes on load from definition and location files.
-```c++
-bool Resources.LoadScene(std::string path);
-```
-> Definition files initiate and define resources for use within the engine.
-```c++
-bool Resources.LoadDefinitions(std::string path);
-```
-> Locations files place and structure objects within the scene.
-```c++
-bool Resources.LoadLocations(std::string path);
 ```
