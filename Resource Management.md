@@ -73,7 +73,7 @@ ColliderTag* Resources.FindColliderTag(std::string resourceName);
 <br><br/>
 ## Create an object from a loaded resource.
 
-> Create a mesh object from a mesh model resource tag.
+> Create a mesh object from a model resource tag.
 ```c++
 Mesh* Resources.CreateMeshFromTag(std::string resourceName);
 ```
