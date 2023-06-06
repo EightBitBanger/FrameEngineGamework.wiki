@@ -51,7 +51,7 @@ bool    Renderer.DestroyShader(Shader* shaderPtr);
 
 > Camera object provide a projection angle and view for rendering.
 
-> Note the camera must be assigned to the render system`s "cameraMain" pointer.
+> Note that the camera must be assigned to the render system`s "cameraMain" pointer in order to be actively rendered.
 ```c++
 Camera* Renderer.CreateCamera(void);
 bool    Renderer.DestroyCamera(Camera* cameraPtr);
@@ -98,13 +98,9 @@ Scene* Renderer.GetRenderQueueScene(unsigned int index);
 
 
 <br><br/>
-## Attachments
+## Rendering a camera
 
-> Pointer to the current sky object used during rendering.
-```c++
-Sky* Renderer.skyMain;
-```
-> Pointer to the current camera object used during rendering.
+> A camera object must be assigned to the cameraMain pointer to render the camera when a frame is drawn.
 ```c++
 Camera* Renderer.cameraMain;
 ```
