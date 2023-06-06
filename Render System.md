@@ -31,7 +31,7 @@ void Renderer.SetViewport(unsigned int x, unsigned int y, unsigned int w, unsign
 <br><br/>
 ## Components
 
-> Entity objects provide a transformation for attached render objects.
+> Entity objects provide a transform for attached render objects.
 ```c++
 Entity* Renderer.CreateEntity(void);
 bool    Renderer.DestroyEntity(Entity* entityPtr);
