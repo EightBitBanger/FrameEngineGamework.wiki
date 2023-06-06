@@ -1,4 +1,4 @@
-The render system will allocate and manage objects associated with the rendering pipeline. Objects including meshes, materials, cameras and many others provide the user with complete control over the render scene.
+The render system will allocate and manage objects associated with the rendering pipeline. Objects including meshes, materials, cameras and many others provide you with complete control over the render pipeline and overall scene.
 
 <br><br/>
 
