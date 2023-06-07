@@ -5,15 +5,15 @@ Script objects provide function pointers for the user to assign custom functiona
 
 > This function pointer will be called on object creation.
 ```c++
-void(*Script::OnCreate)();
+void(*Script.OnCreate)();
 ```
 
 > This function pointer will be called once per frame.
 ```c++
-void(*Script::OnUpdate)();
+void(*Script.OnUpdate)();
 ```
 
 > This state tracks whether OnCreate() has already been called.
 ```c++
-bool Script::hasBeenInitiated;
+bool Script.hasBeenInitiated;
 ```
