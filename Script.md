@@ -13,7 +13,7 @@ void(*Script::OnCreate)();
 void(*Script::OnUpdate)();
 ```
 
-> State tracking whether OnCreate() has already been called.
+> This state tracks whether OnCreate() has already been called.
 ```c++
 bool Script::hasBeenInitiated;
 ```
