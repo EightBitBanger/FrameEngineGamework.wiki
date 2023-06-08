@@ -55,10 +55,10 @@ void Engine.DestroyComponent(Component* componentPtr);
 GameObject* Engine.CreateCameraController(glm::vec3 position);
 ```
 
-### Entity renderer component
-> Create an entity renderer component from a mesh and a material and return its pointer.
+### Mesh renderer component
+> Create a mesh renderer component from a mesh and a material and return its pointer.
 ```c++
-Component* Engine.CreateComponentEntityRenderer(Mesh* meshPtr, Material* materialPtr);
+Component* Engine.CreateComponentMeshRenderer(Mesh* meshPtr, Material* materialPtr);
 ```
 
 ### Light component
