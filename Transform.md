@@ -45,7 +45,7 @@ glm::vec3 GetPosition(void);
 ```
 > Get the rotation of the transform matrix.
 ```c++
-glm::quat GetRotation(void);
+glm::quat GetOrientation(void);
 ```
 > Get the scale of the transform matrix.
 ```c++
