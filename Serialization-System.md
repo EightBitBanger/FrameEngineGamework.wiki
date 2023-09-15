@@ -1,0 +1,1 @@
+The serialization system provides the ability to save and load binary data to and from files.
