@@ -26,7 +26,7 @@ This wiki⁭ will provide a reference to classes, functions and types used in th
 * [Scripting](Scripting System)
   * [Script](Script)
 
-* [Serialization](Serialization System)
+* [Serialization](Serialzation System)
 
 * [Physics](Physics System)
 
