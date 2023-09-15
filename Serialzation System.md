@@ -1,0 +1,1 @@
+The serialization system provides functions for saving and loading data to and from files.
