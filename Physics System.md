@@ -33,7 +33,7 @@ void Physics.SetWorldGravity(float x, float y, float z);
 ```c++
 rp3d::RigidBody* Physics.CreateRigidBody(float x=0.0, float y=0.0, float z=0.0);
 ```
-> Destroy a rigid body. Note that the rigid body objects are not destroyed but are added to a free list pool.
+> Destroy a rigid body.
 ```c++
 void Physics.DestroyRigidBody(rp3d::RigidBody* rigidBodyPtr);
 ```
