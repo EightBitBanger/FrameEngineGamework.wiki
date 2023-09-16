@@ -112,3 +112,18 @@ void Material::SetBlendingAlpha(GLint srca, GLint desta);
 ```c++
 void Material::SetBlendingFunction(GLint func);
 ```
+
+
+<br><br/>
+## Shader
+
+> Get the current shader from this material.
+```c++
+Shader* Material::GetShader(void);
+```
+
+> Set the shader for this material.
+```c++
+void Material::SetShader(Shader* newShader);
+```
+
