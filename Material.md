@@ -128,6 +128,14 @@ void Material::SetBlendingFunction(GLint func);
 
 
 <br><br/>
+## MipMaps
+
+> Generate mipmaps for the current texture.
+```c++
+void Material::GenerateMipMaps(void);
+```
+
+<br><br/>
 ## Shader
 
 > Get the current shader from this material.
