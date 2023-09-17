@@ -52,7 +52,13 @@ void Engine.DestroyComponent(Component* componentPtr);
 >
 > Note that the game object will come with a camera component and a scripting component.
 ```c++
-GameObject* Engine.CreateCameraController(glm::vec3 position);
+GameObject* Engine.CreateCameraController(glm::vec3 position, glm::vec3 scale);
+```
+
+### Sky generation
+> Generate a sky object and return its pointer.
+```c++
+GameObject* Engine.CreateSky(std::string meshTagName, std::string shaderTagName, Color colorLow, Color colorHigh, float biasMul);
 ```
 
 ### Mesh renderer component
