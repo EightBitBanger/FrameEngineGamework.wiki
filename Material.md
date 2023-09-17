@@ -63,6 +63,19 @@ void Material::SetFaceWindingOrder(GLint direction);
 
 
 <br><br/>
+## Texture filtration
+
+> Get texture filtration.
+```c++
+GLint Material::GetTextureFiltration(void);
+```
+> Set texture filtration.
+```c++
+void Material::SetTextureFiltration(GLint filtration);
+```
+
+
+<br><br/>
 ## Color blending
 
 > Enable/disable blending.
