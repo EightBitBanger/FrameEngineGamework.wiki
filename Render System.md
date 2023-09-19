@@ -31,7 +31,7 @@ void Renderer.SetViewport(unsigned int x, unsigned int y, unsigned int w, unsign
 <br><br/>
 ## Components
 
-> Mesh renderer objects provide a transform for attached render objects.
+> Mesh renderer objects provide a transform for attached mesh and material objects.
 ```c++
 MeshRenderer* Renderer.CreateMeshRenderer(void);
 bool          Renderer.DestroyMeshRenderer(MeshRenderer* meshRendererPtr);
