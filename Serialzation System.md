@@ -1,4 +1,4 @@
-The serialization system provides functions for saving and loading data to and from files.
+The serialization system provides functions for saving and loading binary data to and from files.
 
 <br><br/>
 
