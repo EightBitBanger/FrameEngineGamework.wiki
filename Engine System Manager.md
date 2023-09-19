@@ -27,7 +27,7 @@ void Engine.DestroyGameObject(GameObject* gameObjectPtr);
 
 ### Defined component types
 ```c++
-ComponentType::Renderer
+ComponentType::MeshRenderer
 ComponentType::RigidBody
 ComponentType::Script
 ComponentType::Camera
