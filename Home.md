@@ -16,7 +16,7 @@ This wiki⁭ will provide a reference to classes, functions and types used in th
 
 * [Renderer](Render System)
   * [Camera](Camera)
-  * [Entity](Entity)
+  * [MeshRenderer](MeshRenderer)
   * [Mesh](Mesh)
   * [Material](Material)
   * [Shader](Shader)
