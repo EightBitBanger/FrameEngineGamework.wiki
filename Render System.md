@@ -31,10 +31,10 @@ void Renderer.SetViewport(unsigned int x, unsigned int y, unsigned int w, unsign
 <br><br/>
 ## Components
 
-> Entity objects provide a transform for attached render objects.
+> Mesh renderer objects provide a transform for attached render objects.
 ```c++
-Entity* Renderer.CreateEntity(void);
-bool    Renderer.DestroyEntity(Entity* entityPtr);
+MeshRenderer* Renderer.CreateMeshRenderer(void);
+bool          Renderer.DestroyMeshRenderer(MeshRenderer* meshRendererPtr);
 ```
 
 > Mesh objects contain vertex buffer and sub mesh data.
