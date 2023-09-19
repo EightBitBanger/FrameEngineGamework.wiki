@@ -6,17 +6,17 @@ The game object provides a container for component objects to add functionality.
 
 > Object name
 ```c++
-std::string name;
+std::string GameObject::name;
 ```
 
 > State whether the object is active.
 ```c++
-bool isActive;
+bool GameObject::isActive;
 ```
 
 > Set the position of the object. Calling this function will also update the position of any attached component objects.
 ```c++
-void SetPosition(float x, float y, float z);
+void GameObject::SetPosition(float x, float y, float z);
 ```
 
 
@@ -26,24 +26,24 @@ void SetPosition(float x, float y, float z);
 
 > Add a component to the game object.
 ```c++
-void AddComponent(Component* component);
+void GameObject::AddComponent(Component* component);
 ```
 > Remove a component from the game object.
 ```c++
-bool RemoveComponent(Component* component);
+bool GameObject::RemoveComponent(Component* component);
 ```
 > Find a component by its type.
 ```c++
-Component* FindComponent(ComponentType type);
+Component* GameObject::FindComponent(ComponentType type);
 ```
 
 > Get a component by its index position.
 ```c++
-Component* GetComponent(unsigned int index);
+Component* GameObject::GetComponentIndex(unsigned int index);
 ```
 > Get the number of components attached to the game object.
 ```c++
-unsigned int GetComponentCount(void);
+unsigned int GameObject::GetComponentCount(void);
 ```
 
 <br><br/>
@@ -54,22 +54,22 @@ Physics functions apply only if the game object has a rigid body component, othe
 
 > Add directional force to the rigid body.
 ```c++
-void AddForce(float x, float y, float z);
+void GameObject::AddForce(float x, float y, float z);
 ```
 > Add rotational torque to the rigid body.
 ```c++
-void AddTorque(float x, float y, float z);
+void GameObject::AddTorque(float x, float y, float z);
 ```
 
 ### Colliders
 
 > Add a collider from a resource tag at the offset position x, y, z.
 ```c++
-void AddCollider(ColliderTag* colliderTag, float x, float y, float z);
+void GameObject::AddCollider(ColliderTag* colliderTag, float x, float y, float z);
 ```
 > Add a box collider shape at the offset position x, y, z.
 ```c++
-void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
+void GameObject::AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 ```
 
 
@@ -77,20 +77,20 @@ void AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, float z);
 
 > Set the rigid body mass.
 ```c++
-void SetMass(float mass);
+void GameObject::SetMass(float mass);
 ```
 > Set the rigid body physical resistance to movement.
 ```c++
-void SetLinearDamping(float damping);
+void GameObject::SetLinearDamping(float damping);
 ```
 > Set the rigid body physical resistance to rotation.
 ```c++
-void SetAngularDamping(float damping);
+void GameObject::SetAngularDamping(float damping);
 ```
 
 > Calculate the physical weight proportions by the size and offset of attached colliders.
 ```c++
-void CalculatePhysics(void);
+void GameObject::CalculatePhysics(void);
 ```
 
 
@@ -98,11 +98,11 @@ void CalculatePhysics(void);
 
 > Set the linear movement lock multiplier.
 ```c++
-void SetLinearAxisLockFactor(float x, float y, float z);
+void GameObject::SetLinearAxisLockFactor(float x, float y, float z);
 ```
 > Set the angular rotation lock multiplier.
 ```c++
-void SetAngularAxisLockFactor(float x, float y, float z);
+void GameObject::SetAngularAxisLockFactor(float x, float y, float z);
 ```
 
 
@@ -110,16 +110,16 @@ void SetAngularAxisLockFactor(float x, float y, float z);
 
 > Set the gravity state.
 ```c++
-void EnableGravity(bool enabled);
+void GameObject::EnableGravity(bool enabled);
 ```
 
 ### Body type
 > Make the rigid body statically non movable.
 ```c++
-void SetStatic(void);
+void GameObject::SetStatic(void);
 ```
 > Make the rigid body dynamically movable.
 ```c++
-void SetDynamic(void);
+void GameObject::SetDynamic(void);
 ```
 
