@@ -36,9 +36,9 @@ bool GameObject::RemoveComponent(Component* component);
 ```c++
 T* GameObject::GetComponent< T >();
 ```
-> Get a script component by its name.. Nullptr will be returned if no script component by that name exists in this game object.
+> Get a script component by its name. Nullptr will be returned if no script component by that name exists in this game object.
 ```c++
-Script* GameObject::GetComponentScript(std::string scriptName);
+Script* GameObject::GetComponent<Script>(std::string scriptName);
 ```
 > Get a component by its index position.
 ```c++
