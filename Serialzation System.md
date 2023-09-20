@@ -1,5 +1,5 @@
 The serialization system provides functions for saving and loading binary data to and from files.
-The binary data is saved and loaded directly to the file without version checking on load.
+The binary data is saved and loaded directly to the file without version checking of any kind.
 
 <br><br/>
 
