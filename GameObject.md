@@ -32,11 +32,14 @@ void GameObject::AddComponent(Component* component);
 ```c++
 bool GameObject::RemoveComponent(Component* component);
 ```
-> Find a component by its type.
+> Get a component by its template type. Nullptr will be returned if no component type exists in this game object.
 ```c++
-Component* GameObject::FindComponent(ComponentType type);
+T* GameObject::GetComponent< T >();
 ```
-
+> Get a script component by its name.. Nullptr will be returned if no script component by that name exists in this game object.
+```c++
+Script* GameObject::GetComponentScript(std::string scriptName);
+```
 > Get a component by its index position.
 ```c++
 Component* GameObject::GetComponentIndex(unsigned int index);
