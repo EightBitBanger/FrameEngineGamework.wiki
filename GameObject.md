@@ -14,11 +14,6 @@ std::string GameObject::name;
 bool GameObject::isActive;
 ```
 
-> Set the position of the object. Calling this function will also update the position of any attached component objects.
-```c++
-void GameObject::SetPosition(float x, float y, float z);
-```
-
 
 <br><br/>
 
@@ -55,6 +50,10 @@ unsigned int GameObject::GetComponentCount(void);
 
 Physics functions apply only if the game object has a rigid body component, otherwise the functions will have no effect.
 
+> Set the position of the object. Calling this function will also update the position of any attached component objects.
+```c++
+void GameObject::SetPosition(float x, float y, float z);
+```
 > Add directional force to the rigid body.
 ```c++
 void GameObject::AddForce(float x, float y, float z);
