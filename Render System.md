@@ -123,7 +123,7 @@ Shader* Renderer.defaultShader;
 <br><br/>
 ## Drawing a frame
 
-> Draw the current frame as it stands in the scene. This is called internally and generally should not be called from the application layer.
+> Draw the current frame from any active scene in the scene queue. This is called internally and generally should not be called from the application layer.
 ```c++
 void Renderer.RenderFrame(float deltaTime);
 ```
