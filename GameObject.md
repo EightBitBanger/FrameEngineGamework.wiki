@@ -81,6 +81,14 @@ void GameObject::AddColliderBox(rp3d::BoxShape* boxShape, float x, float y, floa
 ```c++
 void GameObject::SetMass(float mass);
 ```
+> Calculate the physical weight proportions by the size and offset of attached colliders.
+```c++
+void GameObject::CalculatePhysics(void);
+```
+
+
+### Damping
+
 > Set the rigid body physical resistance to movement.
 ```c++
 void GameObject::SetLinearDamping(float damping);
@@ -89,14 +97,6 @@ void GameObject::SetLinearDamping(float damping);
 ```c++
 void GameObject::SetAngularDamping(float damping);
 ```
-
-> Calculate the physical weight proportions by the size and offset of attached colliders.
-```c++
-void GameObject::CalculatePhysics(void);
-```
-
-
-### Damping
 
 > Set the linear movement lock multiplier.
 ```c++
