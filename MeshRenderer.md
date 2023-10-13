@@ -18,28 +18,20 @@ Transform MeshRenderer::transform;
 
 > Attach a mesh object to the mesh renderer.
 ```c++
-void MeshRenderer::AttachMesh(Mesh* meshPtr);
-```
-> Detach the mesh object from the mesh renderer.
-```c++
-void MeshRenderer::DetachMesh(void);
+void MeshRenderer::SetMesh(Mesh* meshPtr);
 ```
 > Return the attached mesh object.
 ```c++
-Mesh* MeshRenderer::GetAttachedMesh(void);
+Mesh* MeshRenderer::GetMesh(void);
 ```
 
 ### Material
 
 > Attach a material object to the mesh renderer.
 ```c++
-void MeshRenderer::AttachMaterial(Material* materialPtr);
-```
-> Detach the material object from the mesh renderer.
-```c++
-void MeshRenderer::DetachMaterial(void);
+void MeshRenderer::SetMaterial(Material* materialPtr);
 ```
 > Return the attached material object.
 ```c++
-Material* MeshRenderer::GetAttachedMaterial(void);
+Material* MeshRenderer::GetMaterial(void);
 ```
