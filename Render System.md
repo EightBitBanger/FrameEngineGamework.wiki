@@ -88,7 +88,7 @@ unsigned int Renderer.GetRenderQueueSize(void);
 ```
 > Return a scene object from the render queue at the position in the index. 
 ```c++
-Scene* Renderer.GetRenderQueueScene(unsigned int index);
+Scene* Renderer[ unsigned int index ];
 ```
 
 
