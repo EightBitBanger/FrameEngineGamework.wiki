@@ -71,15 +71,13 @@ bool   Renderer.DestroyLight(Light* lightPtr);
 
 <br><br/>
 ## Scene system
-
+Note that scenes must be added to the render queue in order to be rendered.
 > Create a scene object and return its pointer.
 ```c++
 Scene* Renderer.CreateScene(void);
 bool   Renderer.DestroyScene(Scene* scenePtr);
 ```
 > The render queue is a list of scenes that the renderer will draw to the render context.
-
-> Note that scenes must be added to the render queue in order to be rendered.
 ```c++
 void Renderer.AddSceneToRenderQueue(Scene* scene);
 bool Renderer.RemoveSceneFromRenderQueue(Scene* scene);
