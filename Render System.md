@@ -100,9 +100,13 @@ Scene* Renderer.GetRenderQueueScene(unsigned int index);
 <br><br/>
 ## Rendering a camera
 
-> A camera object must be assigned to the cameraMain pointer to render the camera when a frame is drawn.
+> Assign a camera to the renderer.
 ```c++
-Camera* Renderer.cameraMain;
+Camera* Renderer.SetCamera();
+```
+> Get the currently assigned camera from the renderer.
+```c++
+Camera* Renderer.SetCamera();
 ```
 
 
