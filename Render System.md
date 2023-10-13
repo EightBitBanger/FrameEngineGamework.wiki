@@ -102,11 +102,11 @@ Scene* Renderer.GetRenderQueueScene(unsigned int index);
 
 > Assign a camera to the renderer.
 ```c++
-Camera* Renderer.SetCamera();
+void Renderer.SetCamera(Camera* newCamera);
 ```
 > Get the currently assigned camera from the renderer.
 ```c++
-Camera* Renderer.SetCamera();
+Camera* Renderer.GetCamera(void);
 ```
 
 
