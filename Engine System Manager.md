@@ -47,11 +47,10 @@ void Engine.DestroyComponent(Component* componentPtr);
 
 <br><br/>
 ## Special game objects and components
+The game objects returned will be assembled with required components.
 
 ### Camera controller
 > Create a camera controller game object and return its pointer.
->
-> Note that the game object will come with a camera component and a scripting component.
 ```c++
 GameObject* Engine.CreateCameraController(glm::vec3 position, glm::vec3 scale);
 ```
