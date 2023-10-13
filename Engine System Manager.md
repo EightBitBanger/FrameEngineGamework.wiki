@@ -58,7 +58,11 @@ GameObject* Engine.CreateCameraController(glm::vec3 position, glm::vec3 scale);
 ### Sky generation
 > Generate a sky object and return its pointer.
 ```c++
-GameObject* Engine.CreateSky(std::string meshTagName, std::string shaderTagName, Color colorLow, Color colorHigh, float biasMul);
+GameObject* Engine.CreateSky(string meshTagName,
+                             string shaderTagName,
+                             Color colorLow,
+                             Color colorHigh,
+                             float biasMul);
 ```
 
 ### Mesh renderer component
