@@ -3,7 +3,7 @@ This wiki⁭ will provide a reference to classes, functions and types used in th
 
 <br><br/>
 
-## Core engine systems
+## Core engine systems and components
 * [Engine](Engine System Manager)
   * [GameObject](GameObject)
   * [Component](Component)
