@@ -4,7 +4,7 @@ Game objects are the base object into which components can be added. In this exa
 
 ### Create a game object
 
-The following code example describes how to get a game object from the `Engine.` system. The game object will contain a transform component by default. Note: The transform component should not be removed for proper functionality of the game object with its respective systems.
+The following code example describes how to get a game object from the engine. The game object will contain a transform component by default. Note: The transform component should not be removed for proper functionality of the game object with its respective systems.
 
 ```c++
 // Create and return a pointer from the create function while the
