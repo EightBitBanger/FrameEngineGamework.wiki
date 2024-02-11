@@ -7,8 +7,8 @@ Game objects are the base object into which components can be added. In this exa
 The following code example describes how to get a game object from the `Engine.` system. The game object will contain a transform component by default. Note: The transform component should not be removed for proper functionality of the game object with its respective systems.
 
 ```c++
-// Create and return a pointer from the create function
-// while the type is specified as a GameObject.
+// Create and return a pointer from the create function while the
+// type is specified as a GameObject.
 
 GameObject* objectPtr = Engine.Create< GameObject >();
 
