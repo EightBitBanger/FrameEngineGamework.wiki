@@ -1,6 +1,6 @@
 
 ### Game objects
-This example will show how to create game objects.
+Game objects are the base object into which components can be added. In this example you will learn how to create and destroy a game object.
 
 <br>
 
