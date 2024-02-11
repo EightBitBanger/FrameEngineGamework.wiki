@@ -1,8 +1,8 @@
-
-### Game objects
 Game objects are the base object into which components can be added. In this example you will learn how to create and destroy a game object.
 
 <br>
+
+### Create a game object
 
 The following code example describes how to get a game object from the `Engine.` system. The game object will contain a transform component by default. Note: The transform component should not be removed for proper functionality of the game object with its respective systems.
 
@@ -13,6 +13,10 @@ The following code example describes how to get a game object from the `Engine.`
 GameObject* objectPtr = Engine.Create< GameObject >();
 
 ```
+
+<br>
+
+### Destroy a game object
 
 Destroying a game object is as simple as calling the complementary destroy function from the `Engine.` system. Note: Any attached components will be cleaned up unless the component is removed from the game object prior to deletion.
 ```c++
