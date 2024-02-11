@@ -1,0 +1,22 @@
+This example will show how to create game objects and add components to add functionality.
+
+<br><br/>
+
+### Game objects
+
+The following code example describes how to get a game object from the `Engine.` system. The game object will contain a transform component by default. Note: The transform component should not be removed for proper functionality of the game object with its respective systems.
+
+```c++
+// Create and return a pointer from the create function while the type is specified as a GameObject
+
+GameObject* objectPtr = Engine.Create< GameObject >();
+
+```
+
+Destroying a game object is as simple as calling the complementary destroy function from the `Engine.` system.
+```c++
+// The pointer is passed into the destroy function while the type is specified as a GameObject
+
+Engine.Destroy< GameObject >( objectPtr );
+```
+
