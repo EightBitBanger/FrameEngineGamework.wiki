@@ -3,13 +3,16 @@ Components are simple containers for other objects which can be added to a game 
 <br>
 
 ### Create a component and add it to a game object
-The following code example describes how to get a component from the `Engine.` system. The component will contain the object specified by argument.
+The following code example describes how to get a new component from the `Engine.` system and attach it to a game object. The component will contain the object specified via template.
 
 ```c++
 // Get a component from the engine. The component in this example is a mesh renderer component.
+
 Component* componentPtr = Engine.CreateComponent< MeshRenderer >();
 
+
 // Add the mesh renderer component to the game object.
+
 gameObject->AddComponent( componentPtr );
 ```
 
